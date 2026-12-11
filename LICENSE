@@ -71,3 +71,11 @@ assets/fonts/pjs-latin.woff2 y assets/fonts/pjs-latin-ext.woff2 son subconjuntos
 de Plus Jakarta Sans, Copyright 2020 The Plus Jakarta Sans Project Authors
 (https://github.com/tokotype/PlusJakartaSans), distribuida bajo la SIL Open Font
 License 1.1. El texto completo está en assets/fonts/OFL.txt.
+
+
+4. Script de estadísticas / Analytics script — ISC License
+---------------------------------------------------------
+
+goatcounter.js es una copia del script de GoatCounter
+(https://github.com/arp242/goatcounter), publicado bajo la licencia ISC
+(https://opensource.org/licenses/ISC). Copyright de sus autores.
