@@ -17,7 +17,7 @@ window.DATA.communities = [
   { id: "kcd", type: "event", name: "KCD Argentina 2026 · 3/10", year: "2026" },
   { id: "eva", type: "event", name: "EVA 2026 · Exposición de Videojuegos Argentina", year: "2026" },
   { id: "lags", type: "event", name: "LAGS · Latin American Game Show", year: "2026" },
-  { id: "techla", type: "event", name: "Techla · Planetario de Buenos Aires · 26/11", year: "2026" },
+  { id: "techla", type: "event", name: "Tech.La 2026 · Planetario de Buenos Aires · 26/11", year: "2026" },
   { id: "devconverge", type: "event", name: "DevConverge LATAM · IB Campus Interbanking · 3/12", year: "2026" },
   { id: "hack", type: "event", name: "Hack the Talent Zone", year: "2026" },
   { id: "steam", type: "community", name: "STEAM Girls Club", year: "", logo: "assets/comunidades/logo-steam-girls-club.jpg" },
@@ -49,7 +49,7 @@ _comm(window.T.es, "Comunidades", {
     kcd: { role: "Voluntaria", desc: "Voluntariado en KCD Argentina 2026 (Kubernetes Community Days), el 3 de octubre." },
     eva: { role: "Voluntaria y asistente", desc: "Voluntaria en la EVA 2026, la Exposición de Videojuegos Argentina organizada por ADVA, donde también participé como asistente." },
     lags: { role: "Asistente", desc: "Asistí al LAGS (Latin American Game Show), encuentro de la industria de videojuegos de Latinoamérica." },
-    techla: { role: "Asistente", desc: "Asistí al evento de Techla en el Planetario de Buenos Aires: charlas bajo la cúpula sobre impacto, experiencia integral, escalabilidad, datos e IA y diseño UX." },
+    techla: { role: "Asistente", desc: "Asistí a Tech.La 2026 en el Planetario de Buenos Aires: charlas bajo la cúpula sobre impacto, experiencia integral, escalabilidad, datos e IA y diseño UX." },
     devconverge: { role: "Asistente", desc: "Asistí al meetup de DevConverge LATAM en el IB Campus de Interbanking, con charlas técnicas y networking con las comunidades que lo acompañan." },
     hack: { role: "Participante", desc: "Stand de Women Hacks en Ekoparty 2026, con mentorías de STEAM Girls Club." },
     steam: { role: "Miembro", desc: "Comunidad que impulsa el talento tech de las mujeres con formación, visibilidad y red de apoyo: proyectos, charlas, talleres y ofertas de empleo." },
@@ -80,7 +80,7 @@ _comm(window.T.en, "Communities", {
     kcd: { role: "Volunteer", desc: "Volunteering at KCD Argentina 2026 (Kubernetes Community Days) on 3 October." },
     eva: { role: "Volunteer and attendee", desc: "Volunteer at EVA 2026, the Argentine Video Game Expo organised by ADVA, where I also took part as an attendee." },
     lags: { role: "Attendee", desc: "Attended LAGS (Latin American Game Show), a gathering of the Latin American video game industry." },
-    techla: { role: "Attendee", desc: "Attended the Techla event at the Buenos Aires Planetarium: talks under the dome on impact, end-to-end experience, scalability, data & AI and UX design." },
+    techla: { role: "Attendee", desc: "Attended Tech.La 2026 at the Buenos Aires Planetarium: talks under the dome on impact, end-to-end experience, scalability, data & AI and UX design." },
     devconverge: { role: "Attendee", desc: "Attended the DevConverge LATAM meetup at Interbanking’s IB Campus, with technical talks and networking with its partner communities." },
     hack: { role: "Participant", desc: "Women Hacks stand at Ekoparty 2026, with mentoring by STEAM Girls Club." },
     steam: { role: "Member", desc: "A community that boosts women's tech talent with training, visibility and a support network: projects, talks, workshops and job offers." },
@@ -111,7 +111,7 @@ _comm(window.T.fr, "Communautés", {
     kcd: { role: "Bénévole", desc: "Bénévolat à KCD Argentina 2026 (Kubernetes Community Days), le 3 octobre." },
     eva: { role: "Bénévole et participante", desc: "Bénévole à l’EVA 2026, l’Exposition argentine du jeu vidéo organisée par l’ADVA, à laquelle j’ai aussi participé en tant que visiteuse." },
     lags: { role: "Participante", desc: "Participation au LAGS (Latin American Game Show), rencontre de l’industrie du jeu vidéo d’Amérique latine." },
-    techla: { role: "Participante", desc: "Participation à l’événement Techla au Planétarium de Buenos Aires : conférences sous la coupole sur l’impact, l’expérience intégrale, la scalabilité, les données et l’IA et le design UX." },
+    techla: { role: "Participante", desc: "Participation à Tech.La 2026 au Planétarium de Buenos Aires : conférences sous la coupole sur l’impact, l’expérience intégrale, la scalabilité, les données et l’IA et le design UX." },
     devconverge: { role: "Participante", desc: "Participation au meetup DevConverge LATAM à l’IB Campus d’Interbanking, avec des conférences techniques et du networking avec les communautés partenaires." },
     hack: { role: "Participante", desc: "Stand Women Hacks à Ekoparty 2026, avec du mentorat de STEAM Girls Club." },
     steam: { role: "Membre", desc: "Communauté qui soutient les talents tech féminins avec formation, visibilité et réseau d'entraide : projets, conférences, ateliers et offres d'emploi." },
@@ -142,7 +142,7 @@ _comm(window.T.de, "Communities", {
     kcd: { role: "Freiwillige", desc: "Freiwilligenarbeit bei der KCD Argentina 2026 (Kubernetes Community Days) am 3. Oktober." },
     eva: { role: "Freiwillige und Teilnehmerin", desc: "Freiwillige bei der EVA 2026, der argentinischen Videospielmesse der ADVA, an der ich auch als Besucherin teilgenommen habe." },
     lags: { role: "Teilnehmerin", desc: "Teilnahme an der LAGS (Latin American Game Show), einem Treffen der lateinamerikanischen Videospielbranche." },
-    techla: { role: "Teilnehmerin", desc: "Teilnahme am Techla-Event im Planetarium von Buenos Aires: Vorträge unter der Kuppel zu Impact, ganzheitlicher Experience, Skalierbarkeit, Daten & KI und UX-Design." },
+    techla: { role: "Teilnehmerin", desc: "Teilnahme an Tech.La 2026 im Planetarium von Buenos Aires: Vorträge unter der Kuppel zu Impact, ganzheitlicher Experience, Skalierbarkeit, Daten & KI und UX-Design." },
     devconverge: { role: "Teilnehmerin", desc: "Teilnahme am DevConverge-LATAM-Meetup im IB Campus von Interbanking, mit Fachvorträgen und Networking mit den Partner-Communities." },
     hack: { role: "Teilnehmerin", desc: "Women-Hacks-Stand auf der Ekoparty 2026, mit Mentoring von STEAM Girls Club." },
     steam: { role: "Mitglied", desc: "Eine Community, die Tech-Talente von Frauen fördert: Weiterbildung, Sichtbarkeit und ein Unterstützungsnetzwerk mit Projekten, Vorträgen, Workshops und Stellenangeboten." },
@@ -157,6 +157,13 @@ _comm(window.T.de, "Communities", {
 });
 // Fotos de la sección "En comunidad" (página principal). cap = leyenda opcional.
 window.DATA.moments = [
+  { "src": "assets/galeria/techla-planetario-cari.jpg", "w": 750, "h": 1000, "cap": "Tech.La 2026" },
+  { "src": "assets/galeria/techla-planetario-cari-2.jpg", "w": 750, "h": 1000, "cap": "Tech.La 2026" },
+  { "src": "assets/galeria/techla-planetario-atardecer.jpg", "w": 1000, "h": 753, "cap": "Tech.La 2026" },
+  { "src": "assets/galeria/techla-cupula.jpg", "w": 753, "h": 1000, "cap": "Tech.La 2026" },
+  { "src": "assets/galeria/techla-entrada.jpg", "w": 750, "h": 1000, "cap": "Tech.La 2026" },
+  { "src": "assets/galeria/techla-escenario.jpg", "w": 750, "h": 1000, "cap": "Tech.La 2026" },
+  { "src": "assets/galeria/techla-planetario-noche.jpg", "w": 753, "h": 1000, "cap": "Tech.La 2026" },
   { "src": "assets/galeria/interbanking-ib-campus.jpg", "w": 1000, "h": 753, "cap": "Interbanking" },
   { "src": "assets/galeria/interbanking-meetup.jpg", "w": 1000, "h": 753, "cap": "Interbanking" },
   { "src": "assets/galeria/interbanking-charla.jpg", "w": 753, "h": 1000, "cap": "Interbanking" },
@@ -291,9 +298,11 @@ window.DATA.moments = [
   }
 ];
 window.DATA.reels = [
+  { id: "techla", name: "Tech.La 2026", src: "assets/video/reel-techla.mp4", poster: "assets/video/reel-techla-poster.jpg", w: 540, h: 960 },
+  { id: "interbanking", name: "DevConverge · Interbanking", src: "assets/video/reel-interbanking.mp4", poster: "assets/video/reel-interbanking-poster.jpg", w: 540, h: 960 },
   { id: "ekoparty", name: "Ekoparty 22", src: "assets/video/reel-ekoparty.mp4", poster: "assets/video/reel-poster.jpg", w: 540, h: 960 }
 ];
-window.DATA.reel = window.DATA.reels[0];
+window.DATA.reel = window.DATA.reels[2];
 
 window.T.es.moments = {"title": "En comunidad", "intro": "Eventos, stands, visitas y mucha gente que construye tecnología. Algunos momentos de este año.", "alt": "Foto de un evento de comunidad", "reel": "Reel · Ekoparty 22", "play": "Reproducir", "pause": "Pausar", "close": "Cerrar", "prev": "Anterior", "next": "Siguiente", "cta": "Ver todas las comunidades", "portrait": "Retrato de Carina Alejandra Luna"};
 window.T.en.moments = {"title": "In the community", "intro": "Events, booths, visits and plenty of people building technology. A few moments from this year.", "alt": "Photo from a community event", "reel": "Reel · Ekoparty 22", "play": "Play", "pause": "Pause", "close": "Close", "prev": "Previous", "next": "Next", "cta": "See all communities", "portrait": "Portrait of Carina Alejandra Luna"};
@@ -303,6 +312,7 @@ window.T.de.moments = {"title": "In der Community", "intro": "Events, Messestän
 
 // Álbumes de la galería (los nombres propios no se traducen; "more" usa moments.albumMore)
 window.DATA.albums = [
+  { id: "techla", name: "Tech.La · Planetario" },
   { id: "interbanking", name: "DevConverge · Interbanking" },
   { id: "nerdearla", name: "Nerdearla 2026" },
   { id: "aws", name: "AWS Community Day" },
@@ -320,6 +330,7 @@ window.DATA.albums = [
     "youtube-space": "youtube", "crea-inspira-conecta": "youtube",
     "nerdearla-fiesta-google-1": "nerdearla", "nerdearla-fiesta-google-2": "nerdearla",
     "interbanking-ib-campus": "interbanking", "interbanking-meetup": "interbanking", "interbanking-charla": "interbanking", "interbanking-pantalla": "interbanking", "interbanking-networking": "interbanking", "interbanking-comunidades": "interbanking",
+    "techla-planetario-cari": "techla", "techla-planetario-cari-2": "techla", "techla-planetario-atardecer": "techla", "techla-cupula": "techla", "techla-entrada": "techla", "techla-escenario": "techla", "techla-planetario-noche": "techla",
     "jpmorgan": "jpm", "mirador": "jpm", "panoramica": "jpm"
   };
   window.DATA.moments.forEach(function (m) {
