@@ -17,6 +17,7 @@ window.DATA.communities = [
   { id: "kcd", type: "event", name: "KCD Argentina 2026 · 3/10", year: "2026" },
   { id: "eva", type: "event", name: "EVA 2026 · Exposición de Videojuegos Argentina", year: "2026" },
   { id: "lags", type: "event", name: "LAGS · Latin American Game Show", year: "2026" },
+  { id: "buildwithai", type: "event", name: "Google Build with AI · Buenos Aires · 9/12", year: "2026" },
   { id: "techla", type: "event", name: "Tech.La 2026 · Planetario de Buenos Aires · 26/11", year: "2026" },
   { id: "devconverge", type: "event", name: "DevConverge LATAM · IB Campus Interbanking · 3/12", year: "2026" },
   { id: "hack", type: "event", name: "Hack the Talent Zone", year: "2026" },
@@ -49,6 +50,7 @@ _comm(window.T.es, "Comunidades", {
     kcd: { role: "Voluntaria", desc: "Voluntariado en KCD Argentina 2026 (Kubernetes Community Days), el 3 de octubre." },
     eva: { role: "Voluntaria y asistente", desc: "Voluntaria en la EVA 2026, la Exposición de Videojuegos Argentina organizada por ADVA, donde también participé como asistente." },
     lags: { role: "Asistente", desc: "Asistí al LAGS (Latin American Game Show), encuentro de la industria de videojuegos de Latinoamérica." },
+    buildwithai: { role: "Asistente", desc: "Jornada práctica de Build with AI en las oficinas de Google en Buenos Aires, junto a Google Developer Groups: codelabs guiados y charlas sobre agentes de IA." },
     techla: { role: "Asistente", desc: "Asistí a Tech.La 2026 en el Planetario de Buenos Aires: charlas bajo la cúpula sobre impacto, experiencia integral, escalabilidad, datos e IA y diseño UX." },
     devconverge: { role: "Asistente", desc: "Asistí al meetup de DevConverge LATAM en el IB Campus de Interbanking, con charlas técnicas y networking con las comunidades que lo acompañan." },
     hack: { role: "Participante", desc: "Stand de Women Hacks en Ekoparty 2026, con mentorías de STEAM Girls Club." },
@@ -80,6 +82,7 @@ _comm(window.T.en, "Communities", {
     kcd: { role: "Volunteer", desc: "Volunteering at KCD Argentina 2026 (Kubernetes Community Days) on 3 October." },
     eva: { role: "Volunteer and attendee", desc: "Volunteer at EVA 2026, the Argentine Video Game Expo organised by ADVA, where I also took part as an attendee." },
     lags: { role: "Attendee", desc: "Attended LAGS (Latin American Game Show), a gathering of the Latin American video game industry." },
+    buildwithai: { role: "Attendee", desc: "A hands-on Build with AI day at Google's Buenos Aires offices with Google Developer Groups: guided codelabs and talks on AI agents." },
     techla: { role: "Attendee", desc: "Attended Tech.La 2026 at the Buenos Aires Planetarium: talks under the dome on impact, end-to-end experience, scalability, data & AI and UX design." },
     devconverge: { role: "Attendee", desc: "Attended the DevConverge LATAM meetup at Interbanking’s IB Campus, with technical talks and networking with its partner communities." },
     hack: { role: "Participant", desc: "Women Hacks stand at Ekoparty 2026, with mentoring by STEAM Girls Club." },
@@ -111,6 +114,7 @@ _comm(window.T.fr, "Communautés", {
     kcd: { role: "Bénévole", desc: "Bénévolat à KCD Argentina 2026 (Kubernetes Community Days), le 3 octobre." },
     eva: { role: "Bénévole et participante", desc: "Bénévole à l’EVA 2026, l’Exposition argentine du jeu vidéo organisée par l’ADVA, à laquelle j’ai aussi participé en tant que visiteuse." },
     lags: { role: "Participante", desc: "Participation au LAGS (Latin American Game Show), rencontre de l’industrie du jeu vidéo d’Amérique latine." },
+    buildwithai: { role: "Participante", desc: "Journée pratique Build with AI dans les bureaux de Google à Buenos Aires, avec les Google Developer Groups : codelabs guidés et conférences sur les agents d'IA." },
     techla: { role: "Participante", desc: "Participation à Tech.La 2026 au Planétarium de Buenos Aires : conférences sous la coupole sur l’impact, l’expérience intégrale, la scalabilité, les données et l’IA et le design UX." },
     devconverge: { role: "Participante", desc: "Participation au meetup DevConverge LATAM à l’IB Campus d’Interbanking, avec des conférences techniques et du networking avec les communautés partenaires." },
     hack: { role: "Participante", desc: "Stand Women Hacks à Ekoparty 2026, avec du mentorat de STEAM Girls Club." },
@@ -142,6 +146,7 @@ _comm(window.T.de, "Communities", {
     kcd: { role: "Freiwillige", desc: "Freiwilligenarbeit bei der KCD Argentina 2026 (Kubernetes Community Days) am 3. Oktober." },
     eva: { role: "Freiwillige und Teilnehmerin", desc: "Freiwillige bei der EVA 2026, der argentinischen Videospielmesse der ADVA, an der ich auch als Besucherin teilgenommen habe." },
     lags: { role: "Teilnehmerin", desc: "Teilnahme an der LAGS (Latin American Game Show), einem Treffen der lateinamerikanischen Videospielbranche." },
+    buildwithai: { role: "Teilnehmerin", desc: "Praxistag Build with AI in den Büros von Google in Buenos Aires mit den Google Developer Groups: geführte Codelabs und Vorträge über KI-Agenten." },
     techla: { role: "Teilnehmerin", desc: "Teilnahme an Tech.La 2026 im Planetarium von Buenos Aires: Vorträge unter der Kuppel zu Impact, ganzheitlicher Experience, Skalierbarkeit, Daten & KI und UX-Design." },
     devconverge: { role: "Teilnehmerin", desc: "Teilnahme am DevConverge-LATAM-Meetup im IB Campus von Interbanking, mit Fachvorträgen und Networking mit den Partner-Communities." },
     hack: { role: "Teilnehmerin", desc: "Women-Hacks-Stand auf der Ekoparty 2026, mit Mentoring von STEAM Girls Club." },
@@ -157,6 +162,25 @@ _comm(window.T.de, "Communities", {
 });
 // Fotos de la sección "En comunidad" (página principal). cap = leyenda opcional.
 window.DATA.moments = [
+  { "src": "assets/galeria/ekoparty-cari-escenario.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-cari-stand.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-escenario.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-sponsors-track.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-equipo.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-cyberfinance.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-lockpicking.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-arcade.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-retro.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/ekoparty-ctf.jpg", "w": 753, "h": 1000, "cap": "Ekoparty 22" },
+  { "src": "assets/galeria/buildwithai-google.jpg", "w": 750, "h": 1000, "cap": "Build with AI" },
+  { "src": "assets/galeria/buildwithai-codelab.jpg", "w": 750, "h": 1000, "cap": "Build with AI" },
+  { "src": "assets/galeria/buildwithai-charla.jpg", "w": 753, "h": 1000, "cap": "Build with AI" },
+  { "src": "assets/galeria/buildwithai-agentes.jpg", "w": 1000, "h": 753, "cap": "Build with AI" },
+  { "src": "assets/galeria/buildwithai-cari.jpg", "w": 750, "h": 1000, "cap": "Build with AI" },
+  { "src": "assets/galeria/youtube-equipo.jpg", "w": 753, "h": 1000, "cap": "YouTube Space" },
+  { "src": "assets/galeria/youtube-escalera.jpg", "w": 753, "h": 1000, "cap": "YouTube Space" },
+  { "src": "assets/galeria/youtube-cari.jpg", "w": 753, "h": 1000, "cap": "YouTube Space" },
+  { "src": "assets/galeria/youtube-atril.jpg", "w": 753, "h": 1000, "cap": "YouTube Space" },
   { "src": "assets/galeria/techla-planetario-cari.jpg", "w": 750, "h": 1000, "cap": "Tech.La 2026" },
   { "src": "assets/galeria/techla-planetario-cari-2.jpg", "w": 750, "h": 1000, "cap": "Tech.La 2026" },
   { "src": "assets/galeria/techla-planetario-atardecer.jpg", "w": 1000, "h": 753, "cap": "Tech.La 2026" },
@@ -298,11 +322,14 @@ window.DATA.moments = [
   }
 ];
 window.DATA.reels = [
+  { id: "buildwithai", name: "Build with AI", src: "assets/video/reel-buildwithai.mp4", poster: "assets/video/reel-buildwithai-poster.jpg", w: 540, h: 960 },
   { id: "techla", name: "Tech.La 2026", src: "assets/video/reel-techla.mp4", poster: "assets/video/reel-techla-poster.jpg", w: 540, h: 960 },
   { id: "interbanking", name: "DevConverge · Interbanking", src: "assets/video/reel-interbanking.mp4", poster: "assets/video/reel-interbanking-poster.jpg", w: 540, h: 960 },
+  { id: "hotfixers", name: "Hotfixers · Ekoparty", src: "assets/video/reel-ekoparty-22.mp4", poster: "assets/video/reel-ekoparty-22-poster.jpg", w: 540, h: 960 },
+  { id: "youtube", name: "YouTube Space", src: "assets/video/reel-youtube.mp4", poster: "assets/video/reel-youtube-poster.jpg", w: 540, h: 960 },
   { id: "ekoparty", name: "Ekoparty 22", src: "assets/video/reel-ekoparty.mp4", poster: "assets/video/reel-poster.jpg", w: 540, h: 960 }
 ];
-window.DATA.reel = window.DATA.reels[2];
+window.DATA.reel = window.DATA.reels[5];
 
 window.T.es.moments = {"title": "En comunidad", "intro": "Eventos, stands, visitas y mucha gente que construye tecnología. Algunos momentos de este año.", "alt": "Foto de un evento de comunidad", "reel": "Reel · Ekoparty 22", "play": "Reproducir", "pause": "Pausar", "close": "Cerrar", "prev": "Anterior", "next": "Siguiente", "cta": "Ver todas las comunidades", "portrait": "Retrato de Carina Alejandra Luna"};
 window.T.en.moments = {"title": "In the community", "intro": "Events, booths, visits and plenty of people building technology. A few moments from this year.", "alt": "Photo from a community event", "reel": "Reel · Ekoparty 22", "play": "Play", "pause": "Pause", "close": "Close", "prev": "Previous", "next": "Next", "cta": "See all communities", "portrait": "Portrait of Carina Alejandra Luna"};
@@ -312,8 +339,10 @@ window.T.de.moments = {"title": "In der Community", "intro": "Events, Messestän
 
 // Álbumes de la galería (los nombres propios no se traducen; "more" usa moments.albumMore)
 window.DATA.albums = [
+  { id: "buildwithai", name: "Build with AI · Google" },
   { id: "techla", name: "Tech.La · Planetario" },
   { id: "interbanking", name: "DevConverge · Interbanking" },
+  { id: "ekoparty", name: "Ekoparty 22" },
   { id: "nerdearla", name: "Nerdearla 2026" },
   { id: "aws", name: "AWS Community Day" },
   { id: "google", name: "Google" },
@@ -331,6 +360,9 @@ window.DATA.albums = [
     "nerdearla-fiesta-google-1": "nerdearla", "nerdearla-fiesta-google-2": "nerdearla",
     "interbanking-ib-campus": "interbanking", "interbanking-meetup": "interbanking", "interbanking-charla": "interbanking", "interbanking-pantalla": "interbanking", "interbanking-networking": "interbanking", "interbanking-comunidades": "interbanking",
     "techla-planetario-cari": "techla", "techla-planetario-cari-2": "techla", "techla-planetario-atardecer": "techla", "techla-cupula": "techla", "techla-entrada": "techla", "techla-escenario": "techla", "techla-planetario-noche": "techla",
+    "ekoparty-cari-escenario": "ekoparty", "ekoparty-cari-stand": "ekoparty", "ekoparty-escenario": "ekoparty", "ekoparty-sponsors-track": "ekoparty", "ekoparty-equipo": "ekoparty", "ekoparty-cyberfinance": "ekoparty", "ekoparty-lockpicking": "ekoparty", "ekoparty-arcade": "ekoparty", "ekoparty-retro": "ekoparty", "ekoparty-ctf": "ekoparty",
+    "buildwithai-google": "buildwithai", "buildwithai-codelab": "buildwithai", "buildwithai-charla": "buildwithai", "buildwithai-agentes": "buildwithai", "buildwithai-cari": "buildwithai",
+    "youtube-equipo": "youtube", "youtube-escalera": "youtube", "youtube-cari": "youtube", "youtube-atril": "youtube",
     "jpmorgan": "jpm", "mirador": "jpm", "panoramica": "jpm"
   };
   window.DATA.moments.forEach(function (m) {
