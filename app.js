@@ -301,11 +301,30 @@
       grid.appendChild(el("li", { class: "tile" + (wide ? " wide" : "") }, [btn]));
     });
 
-    var v = $("#reelVideo"), r = window.DATA.reel;
-    if (v && !v.getAttribute("src")) { v.setAttribute("src", r.src); v.setAttribute("poster", r.poster); }
-    if (v) v.setAttribute("aria-label", M.reel);
+    renderReels();
+    var v = $("#reelVideo");
     $("#reelBtn").setAttribute("aria-label", v && !v.paused ? M.pause : M.play);
     $("#lbClose").setAttribute("aria-label", M.close); $("#lbPrev").setAttribute("aria-label", M.prev); $("#lbNext").setAttribute("aria-label", M.next);
+  }
+
+  function reelList() { return window.DATA.reels || [window.DATA.reel]; }
+  function renderReels() {
+    var M = t().moments, list = reelList(), v = $("#reelVideo");
+    if (!list.some(function (r) { return r.id === state.reel; })) state.reel = list[0].id;
+    var r = list.filter(function (x) { return x.id === state.reel; })[0];
+    if (v && v.getAttribute("src") !== r.src) {
+      var wasPlaying = !v.paused;
+      v.setAttribute("src", r.src); v.setAttribute("poster", r.poster);
+      if (wasPlaying) v.play().catch(function () {});
+    }
+    var cap = "Reel · " + r.name;
+    if (v) v.setAttribute("aria-label", cap);
+    $("#reelCap").textContent = cap;
+    var chips = $("#reelChips");
+    chips.hidden = list.length < 2;
+    var labels = {}; list.forEach(function (x) { labels[x.id] = x.name; });
+    filterButtons(chips, list.map(function (x) { return x.id; }), labels, state.reel, function (k) { state.reel = k; renderReels(); });
+    chips.setAttribute("aria-label", M.reels || "Reels");
   }
 
   function showLightbox(i) {
