@@ -158,48 +158,6 @@ _comm(window.T.de, "Communities", {
 // Fotos de la sección "En comunidad" (página principal). cap = leyenda opcional.
 window.DATA.moments = [
   {
-    "src": "assets/galeria/eva-auditorio.jpg",
-    "w": 1000,
-    "h": 668,
-    "cap": "EVA 2026",
-    "credit": "Foto: Felipe Martínez"
-  },
-  {
-    "src": "assets/galeria/eva-escenario-herramientas.jpg",
-    "w": 1000,
-    "h": 668,
-    "cap": "EVA 2026",
-    "credit": "Foto: Felipe Martínez"
-  },
-  {
-    "src": "assets/galeria/eva-escenario-luces.jpg",
-    "w": 1000,
-    "h": 668,
-    "cap": "EVA 2026",
-    "credit": "Foto: Felipe Martínez"
-  },
-  {
-    "src": "assets/galeria/eva-stand-peep.jpg",
-    "w": 1000,
-    "h": 668,
-    "cap": "EVA 2026",
-    "credit": "Foto: Felipe Martínez"
-  },
-  {
-    "src": "assets/galeria/eva-sticker-box.jpg",
-    "w": 1000,
-    "h": 668,
-    "cap": "EVA 2026",
-    "credit": "Foto: Felipe Martínez"
-  },
-  {
-    "src": "assets/galeria/eva-peluche.jpg",
-    "w": 1000,
-    "h": 668,
-    "cap": "EVA 2026",
-    "credit": "Foto: Felipe Martínez"
-  },
-  {
     "src": "assets/galeria/aws-community-day.jpg",
     "w": 720,
     "h": 960,
@@ -324,7 +282,6 @@ window.T.de.moments = {"title": "In der Community", "intro": "Events, Messestän
 
 // Álbumes de la galería (los nombres propios no se traducen; "more" usa moments.albumMore)
 window.DATA.albums = [
-  { id: "eva", name: "EVA 2026" },
   { id: "aws", name: "AWS Community Day" },
   { id: "google", name: "Google" },
   { id: "gcs", name: "Google Cloud Summit" },
@@ -338,7 +295,6 @@ window.DATA.albums = [
     "google-g": "google", "google-sala": "google",
     "google-cloud-summit-acreditacion": "gcs", "google-cloud-summit": "gcs",
     "youtube-space": "youtube", "crea-inspira-conecta": "youtube",
-    "eva-auditorio": "eva", "eva-escenario-herramientas": "eva", "eva-escenario-luces": "eva", "eva-stand-peep": "eva", "eva-sticker-box": "eva", "eva-peluche": "eva",
     "jpmorgan": "jpm", "mirador": "jpm", "panoramica": "jpm"
   };
   window.DATA.moments.forEach(function (m) {
