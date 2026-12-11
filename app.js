@@ -243,6 +243,7 @@
     var C = t().communities;
     var track = $("#carTrack"), dots = $("#carDots"); clear(track); clear(dots);
     var slides = window.DATA.gallery;
+    $("#carousel").hidden = !slides.length;
     slides.forEach(function (g, i) {
       var img = el("img", { src: g.src, alt: g.label, width: g.w, height: g.h, loading: "lazy" });
       var cap = el("figcaption", {}, [el("b", { text: g.label }), g.credit ? el("span", { text: " · " + C.creditLabel + ": " + g.credit }) : null]);

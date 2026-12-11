@@ -6,17 +6,7 @@
    type: event | community | course | project
    ============================================================ */
 
-window.DATA.gallery = [
-  { src: "assets/comunidades/talentoit-plataforma.jpg", community: "talentoit", label: "TalentoIT · Feria Virtual de Empleo Tech", credit: "Potrero Digital", w: 1080, h: 1350 },
-  { src: "assets/comunidades/ekoparty-22-anuncio.jpg", community: "hotfixers", label: "Ekoparty 22 · Buenos Aires", credit: "ekoparty.org", w: 1282, h: 1600 },
-  { src: "assets/comunidades/talentoit-visita-google.jpg", community: "google", label: "Visita a Google · 8/10", credit: "Potrero Digital · Fundación Compromiso", w: 1080, h: 1350 },
-  { src: "assets/comunidades/cloud-speaking-english-club.jpg", community: "english", label: "Cloud Speaking English Club", credit: "AWS User Group Cochabamba", w: 1200, h: 1200 },
-  { src: "assets/comunidades/nerdearla-nerd.jpg", community: "nerdearla", label: "Nerdearla Argentina", credit: "nerdearla.com", w: 533, h: 800 },
-  { src: "assets/comunidades/ekoparty-agenda-2026.jpg", community: "hotfixers", label: "Ekoparty 2026 · Agenda Main Track", credit: "ekoparty.org", w: 1282, h: 1600 },
-  { src: "assets/comunidades/ekoparty-startup-zone.jpg", community: "hotfixers", label: "Ekoparty 2026 · Startup Zone", credit: "ekoparty.org", w: 1080, h: 1350 },
-  { src: "assets/comunidades/ekoparty-main-ctf.jpg", community: "hotfixers", label: "Ekoparty 2026 · Main CTF", credit: "ekoparty.org", w: 1080, h: 1350 },
-  { src: "assets/comunidades/ekoparty-wardriving.jpg", community: "hotfixers", label: "Ekoparty 2026 · Wardriving", credit: "ekoparty.org", w: 1080, h: 1350 }
-];
+window.DATA.gallery = [];
 
 window.DATA.communities = [
   { id: "talentoit", type: "event", name: "Talento IT · Feria virtual de empleo Tech", year: "2026" },
@@ -158,6 +148,18 @@ _comm(window.T.de, "Communities", {
 // Fotos de la sección "En comunidad" (página principal). cap = leyenda opcional.
 window.DATA.moments = [
   {
+    "src": "assets/galeria/nerdearla-fiesta-google-1.jpg",
+    "w": 720,
+    "h": 957,
+    "cap": "Nerdearla 2026"
+  },
+  {
+    "src": "assets/galeria/nerdearla-fiesta-google-2.jpg",
+    "w": 720,
+    "h": 957,
+    "cap": "Nerdearla 2026"
+  },
+  {
     "src": "assets/galeria/aws-community-day.jpg",
     "w": 720,
     "h": 960,
@@ -282,6 +284,7 @@ window.T.de.moments = {"title": "In der Community", "intro": "Events, Messestän
 
 // Álbumes de la galería (los nombres propios no se traducen; "more" usa moments.albumMore)
 window.DATA.albums = [
+  { id: "nerdearla", name: "Nerdearla 2026" },
   { id: "aws", name: "AWS Community Day" },
   { id: "google", name: "Google" },
   { id: "gcs", name: "Google Cloud Summit" },
@@ -295,6 +298,7 @@ window.DATA.albums = [
     "google-g": "google", "google-sala": "google",
     "google-cloud-summit-acreditacion": "gcs", "google-cloud-summit": "gcs",
     "youtube-space": "youtube", "crea-inspira-conecta": "youtube",
+    "nerdearla-fiesta-google-1": "nerdearla", "nerdearla-fiesta-google-2": "nerdearla",
     "jpmorgan": "jpm", "mirador": "jpm", "panoramica": "jpm"
   };
   window.DATA.moments.forEach(function (m) {
