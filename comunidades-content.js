@@ -25,13 +25,15 @@ window.DATA.communities = [
   { id: "nerdearla", type: "event", name: "Nerdearla Argentina 2026", year: "2026", logo: "assets/comunidades/logo-nerdearla.png" },
   { id: "awscd", type: "event", name: "AWS Community Day Argentina", year: "2026" },
   { id: "kcd", type: "event", name: "KCD Argentina 2026 · 3/10", year: "2026" },
+  { id: "eva", type: "event", name: "EVA 2026 · Exposición de Videojuegos Argentina", year: "2026" },
+  { id: "lags", type: "event", name: "LAGS · Latin American Game Show", year: "2026" },
   { id: "hack", type: "event", name: "Hack the Talent Zone", year: "2026" },
   { id: "steam", type: "community", name: "STEAM Girls Club", year: "", logo: "assets/comunidades/logo-steam-girls-club.jpg" },
   { id: "aws", type: "community", name: "AWS User Group Cochabamba", year: "" },
   { id: "english", type: "community", name: "Cloud Speaking English Club", year: "" },
   { id: "tecnokeeper", type: "course", name: "TecnoKeeper · Fundamentos de Ciberseguridad", year: "2026" },
   { id: "innova", type: "project", name: "Innova Lab · Equipo 27", year: "2026" },
-  { id: "s2620", type: "project", name: "Talently Lab · s2620", year: "2026" },
+  { id: "s2620", type: "project", name: "Talently Lab · 7 proyectos", year: "2026" },
   { id: "ux4", type: "project", name: "UX Proyecto #4", year: "" },
   { id: "uxdesp", type: "project", name: "UX/UI Desperdicios", year: "" }
 ];
@@ -53,13 +55,15 @@ _comm(window.T.es, "Comunidades", {
     nerdearla: { role: "Voluntaria", desc: "El evento tech gratuito más grande de Hispanoamérica: charlas y talleres online (22 y 23 de septiembre) y presenciales (24 al 26) en Ciudad Cultural Konex, Buenos Aires." },
     awscd: { role: "Voluntaria", desc: "Evento de tecnología cloud de la comunidad AWS de Argentina: 12 de septiembre de 2026, en UAI Anexo Cisneros (CABA)." },
     kcd: { role: "Voluntaria", desc: "Voluntariado en KCD Argentina 2026 (Kubernetes Community Days), el 3 de octubre." },
+    eva: { role: "Voluntaria y asistente", desc: "Voluntaria en la EVA 2026, la Exposición de Videojuegos Argentina organizada por ADVA, donde también participé como asistente." },
+    lags: { role: "Asistente", desc: "Asistí al LAGS (Latin American Game Show), encuentro de la industria de videojuegos de Latinoamérica." },
     hack: { role: "Participante", desc: "Stand de Women Hacks en Ekoparty 2026, con mentorías de STEAM Girls Club." },
     steam: { role: "Miembro", desc: "Comunidad que impulsa el talento tech de las mujeres con formación, visibilidad y red de apoyo: proyectos, charlas, talleres y ofertas de empleo." },
     aws: { role: "Miembro", desc: "Grupo de usuarios de AWS de Cochabamba (Bolivia), que impulsa iniciativas de comunidad como el Cloud Speaking English Club." },
     english: { role: "Miembro", desc: "Club virtual de práctica oral de inglés para la comunidad tech: 6 sesiones semanales, jueves a las 20:00 (hora de Bolivia), nivel básico e intermedio." },
     tecnokeeper: { role: "Estudiante", desc: "Curso de fundamentos de ciberseguridad." },
     innova: { role: "Frontend", desc: "Equipo del proyecto PRECIAR, la calculadora de costos y punto de equilibrio." },
-    s2620: { role: "UX/UI", desc: "Grupo de simulación de proyectos de Talently Lab." },
+    s2620: { role: "UX/UI · Frontend · QA", desc: "Cohorte de septiembre de 2026: siete grupos de simulación de proyectos (EcoBite, UrbanFix, NovaMarket y SkillUp) como UX/UI, frontend, QA y auditoría." },
     ux4: { role: "Integrante", desc: "Grupo de trabajo de diseño UX/UI." },
     uxdesp: { role: "Integrante", desc: "Grupo de trabajo de diseño UX/UI." }
   }
@@ -80,13 +84,15 @@ _comm(window.T.en, "Communities", {
     nerdearla: { role: "Volunteer", desc: "The largest free tech event in the Spanish-speaking world: online talks and workshops (22–23 September) and in-person ones (24–26) at Ciudad Cultural Konex, Buenos Aires." },
     awscd: { role: "Volunteer", desc: "A cloud technology event by Argentina's AWS community: 12 September 2026 at UAI Anexo Cisneros (Buenos Aires)." },
     kcd: { role: "Volunteer", desc: "Volunteering at KCD Argentina 2026 (Kubernetes Community Days) on 3 October." },
+    eva: { role: "Volunteer and attendee", desc: "Volunteer at EVA 2026, the Argentine Video Game Expo organised by ADVA, where I also took part as an attendee." },
+    lags: { role: "Attendee", desc: "Attended LAGS (Latin American Game Show), a gathering of the Latin American video game industry." },
     hack: { role: "Participant", desc: "Women Hacks stand at Ekoparty 2026, with mentoring by STEAM Girls Club." },
     steam: { role: "Member", desc: "A community that boosts women's tech talent with training, visibility and a support network: projects, talks, workshops and job offers." },
     aws: { role: "Member", desc: "The AWS user group of Cochabamba (Bolivia), behind community initiatives such as the Cloud Speaking English Club." },
     english: { role: "Member", desc: "A virtual spoken-English practice club for the tech community: 6 weekly sessions, Thursdays at 8 pm (Bolivia time), basic and intermediate levels." },
     tecnokeeper: { role: "Student", desc: "Course on cybersecurity fundamentals." },
     innova: { role: "Frontend", desc: "Team behind PRECIAR, the cost and break-even calculator." },
-    s2620: { role: "UX/UI", desc: "A Talently Lab project simulation group." },
+    s2620: { role: "UX/UI · Frontend · QA", desc: "September 2026 cohort: seven project simulation teams (EcoBite, UrbanFix, NovaMarket and SkillUp) in UX/UI, frontend, QA and audit roles." },
     ux4: { role: "Team member", desc: "A UX/UI design working group." },
     uxdesp: { role: "Team member", desc: "A UX/UI design working group." }
   }
@@ -107,13 +113,15 @@ _comm(window.T.fr, "Communautés", {
     nerdearla: { role: "Bénévole", desc: "Le plus grand événement tech gratuit d'Amérique hispanophone : conférences et ateliers en ligne (22 et 23 septembre) puis sur place (24 au 26) à la Ciudad Cultural Konex, Buenos Aires." },
     awscd: { role: "Bénévole", desc: "Événement cloud de la communauté AWS d'Argentine : 12 septembre 2026, à l'UAI Anexo Cisneros (Buenos Aires)." },
     kcd: { role: "Bénévole", desc: "Bénévolat à KCD Argentina 2026 (Kubernetes Community Days), le 3 octobre." },
+    eva: { role: "Bénévole et participante", desc: "Bénévole à l’EVA 2026, l’Exposition argentine du jeu vidéo organisée par l’ADVA, à laquelle j’ai aussi participé en tant que visiteuse." },
+    lags: { role: "Participante", desc: "Participation au LAGS (Latin American Game Show), rencontre de l’industrie du jeu vidéo d’Amérique latine." },
     hack: { role: "Participante", desc: "Stand Women Hacks à Ekoparty 2026, avec du mentorat de STEAM Girls Club." },
     steam: { role: "Membre", desc: "Communauté qui soutient les talents tech féminins avec formation, visibilité et réseau d'entraide : projets, conférences, ateliers et offres d'emploi." },
     aws: { role: "Membre", desc: "Le groupe d'utilisateurs AWS de Cochabamba (Bolivie), à l'origine d'initiatives communautaires comme le Cloud Speaking English Club." },
     english: { role: "Membre", desc: "Club virtuel de pratique orale de l'anglais pour la communauté tech : 6 séances hebdomadaires, le jeudi à 20 h (heure de Bolivie), niveaux débutant et intermédiaire." },
     tecnokeeper: { role: "Étudiante", desc: "Formation aux fondamentaux de la cybersécurité." },
     innova: { role: "Frontend", desc: "L'équipe du projet PRECIAR, le calculateur de coûts et de seuil de rentabilité." },
-    s2620: { role: "UX/UI", desc: "Groupe de simulation de projets de Talently Lab." },
+    s2620: { role: "UX/UI · Frontend · QA", desc: "Cohorte de septembre 2026 : sept équipes de simulation de projets (EcoBite, UrbanFix, NovaMarket et SkillUp) en UX/UI, frontend, QA et audit." },
     ux4: { role: "Membre de l'équipe", desc: "Groupe de travail en design UX/UI." },
     uxdesp: { role: "Membre de l'équipe", desc: "Groupe de travail en design UX/UI." }
   }
@@ -134,19 +142,63 @@ _comm(window.T.de, "Communities", {
     nerdearla: { role: "Freiwillige", desc: "Das größte kostenlose Tech-Event der spanischsprachigen Welt: Vorträge und Workshops online (22.–23. September) und vor Ort (24.–26.) in der Ciudad Cultural Konex, Buenos Aires." },
     awscd: { role: "Freiwillige", desc: "Ein Cloud-Technologie-Event der AWS-Community Argentiniens: 12. September 2026, UAI Anexo Cisneros (Buenos Aires)." },
     kcd: { role: "Freiwillige", desc: "Freiwilligenarbeit bei der KCD Argentina 2026 (Kubernetes Community Days) am 3. Oktober." },
+    eva: { role: "Freiwillige und Teilnehmerin", desc: "Freiwillige bei der EVA 2026, der argentinischen Videospielmesse der ADVA, an der ich auch als Besucherin teilgenommen habe." },
+    lags: { role: "Teilnehmerin", desc: "Teilnahme an der LAGS (Latin American Game Show), einem Treffen der lateinamerikanischen Videospielbranche." },
     hack: { role: "Teilnehmerin", desc: "Women-Hacks-Stand auf der Ekoparty 2026, mit Mentoring von STEAM Girls Club." },
     steam: { role: "Mitglied", desc: "Eine Community, die Tech-Talente von Frauen fördert: Weiterbildung, Sichtbarkeit und ein Unterstützungsnetzwerk mit Projekten, Vorträgen, Workshops und Stellenangeboten." },
     aws: { role: "Mitglied", desc: "Die AWS-Nutzergruppe von Cochabamba (Bolivien), die Community-Initiativen wie den Cloud Speaking English Club anstößt." },
     english: { role: "Mitglied", desc: "Ein virtueller Club zum Üben von gesprochenem Englisch für die Tech-Community: 6 wöchentliche Sitzungen, donnerstags um 20 Uhr (bolivianische Zeit), Grund- und Mittelstufe." },
     tecnokeeper: { role: "Teilnehmerin", desc: "Kurs zu den Grundlagen der Cybersicherheit." },
     innova: { role: "Frontend", desc: "Team hinter PRECIAR, dem Kosten- und Break-even-Rechner." },
-    s2620: { role: "UX/UI", desc: "Eine Projektsimulationsgruppe von Talently Lab." },
+    s2620: { role: "UX/UI · Frontend · QA", desc: "Kohorte September 2026: sieben Projektsimulationsteams (EcoBite, UrbanFix, NovaMarket und SkillUp) in den Rollen UX/UI, Frontend, QA und Audit." },
     ux4: { role: "Teammitglied", desc: "Eine UX/UI-Designarbeitsgruppe." },
     uxdesp: { role: "Teammitglied", desc: "Eine UX/UI-Designarbeitsgruppe." }
   }
 });
 // Fotos de la sección "En comunidad" (página principal). cap = leyenda opcional.
 window.DATA.moments = [
+  {
+    "src": "assets/galeria/eva-auditorio.jpg",
+    "w": 1000,
+    "h": 668,
+    "cap": "EVA 2026",
+    "credit": "Foto: Felipe Martínez"
+  },
+  {
+    "src": "assets/galeria/eva-escenario-herramientas.jpg",
+    "w": 1000,
+    "h": 668,
+    "cap": "EVA 2026",
+    "credit": "Foto: Felipe Martínez"
+  },
+  {
+    "src": "assets/galeria/eva-escenario-luces.jpg",
+    "w": 1000,
+    "h": 668,
+    "cap": "EVA 2026",
+    "credit": "Foto: Felipe Martínez"
+  },
+  {
+    "src": "assets/galeria/eva-stand-peep.jpg",
+    "w": 1000,
+    "h": 668,
+    "cap": "EVA 2026",
+    "credit": "Foto: Felipe Martínez"
+  },
+  {
+    "src": "assets/galeria/eva-sticker-box.jpg",
+    "w": 1000,
+    "h": 668,
+    "cap": "EVA 2026",
+    "credit": "Foto: Felipe Martínez"
+  },
+  {
+    "src": "assets/galeria/eva-peluche.jpg",
+    "w": 1000,
+    "h": 668,
+    "cap": "EVA 2026",
+    "credit": "Foto: Felipe Martínez"
+  },
   {
     "src": "assets/galeria/aws-community-day.jpg",
     "w": 720,
@@ -272,6 +324,7 @@ window.T.de.moments = {"title": "In der Community", "intro": "Events, Messestän
 
 // Álbumes de la galería (los nombres propios no se traducen; "more" usa moments.albumMore)
 window.DATA.albums = [
+  { id: "eva", name: "EVA 2026" },
   { id: "aws", name: "AWS Community Day" },
   { id: "google", name: "Google" },
   { id: "gcs", name: "Google Cloud Summit" },
@@ -285,6 +338,7 @@ window.DATA.albums = [
     "google-g": "google", "google-sala": "google",
     "google-cloud-summit-acreditacion": "gcs", "google-cloud-summit": "gcs",
     "youtube-space": "youtube", "crea-inspira-conecta": "youtube",
+    "eva-auditorio": "eva", "eva-escenario-herramientas": "eva", "eva-escenario-luces": "eva", "eva-stand-peep": "eva", "eva-sticker-box": "eva", "eva-peluche": "eva",
     "jpmorgan": "jpm", "mirador": "jpm", "panoramica": "jpm"
   };
   window.DATA.moments.forEach(function (m) {

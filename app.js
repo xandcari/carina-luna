@@ -131,6 +131,20 @@
         el("span", { class: "when" + (live ? " live" : ""), text: live ? t().education.inProgress : e.when })
       ]));
     });
+    var cl = $("#certList");
+    if (cl) {
+      clear(cl);
+      (window.DATA.certs || []).forEach(function (c) {
+        var name = t().education.certs[c.id];
+        cl.appendChild(el("li", {}, [
+          el("div", {}, [
+            el("b", { text: name }),
+            el("small", { text: c.org + " · " + c.when }),
+            el("a", { class: "cert-link", href: c.img, target: "_blank", rel: "noopener", "aria-label": t().education.certsView + ": " + name, text: t().education.certsView + " ↗" })
+          ])
+        ]));
+      });
+    }
     var ll = $("#langList"); clear(ll);
     t().education.langs.forEach(function (l) { ll.appendChild(el("li", {}, [document.createTextNode(l[0]), el("span", { text: l[1] })])); });
   }
@@ -155,7 +169,8 @@
         el("span", { class: "meta", text: txt.role }),
         el("h3", { text: txt.name }),
         el("p", { text: txt.desc }),
-        el("div", { class: "chips" }, p.stack.map(function (s) { return el("span", { class: "chip", text: s }); }))
+        el("div", { class: "chips" }, p.stack.map(function (s) { return el("span", { class: "chip", text: s }); })),
+        p.url ? el("a", { class: "card-link", href: p.url, target: "_blank", rel: "noopener noreferrer", text: t().ui.visit + " ↗" }) : null
       ]));
     });
   }
@@ -296,7 +311,7 @@
     lbIndex = (i + shown.length) % shown.length;
     var m = shown[lbIndex];
     var img = $("#lbImg"); img.src = m.src; img.alt = m.cap || t().moments.alt;
-    $("#lbCap").textContent = (m.cap ? m.cap + " · " : "") + (lbIndex + 1) + " / " + shown.length;
+    $("#lbCap").textContent = (m.cap ? m.cap + " · " : "") + (m.credit ? m.credit + " · " : "") + (lbIndex + 1) + " / " + shown.length;
   }
   function openLightbox(i) { var lb = $("#lightbox"); showLightbox(i); if (!lb.open) lb.showModal(); }
 

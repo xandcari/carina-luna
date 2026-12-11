@@ -252,6 +252,7 @@ h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.05; font-weight: 80
 .edu-list b { font-weight: 700; display: block; font-size: .95rem; line-height: 1.35; }
 .edu-list small { color: var(--muted); font-size: .82rem; }
 .edu-list .when { font-size: .8rem; font-weight: 800; white-space: nowrap; color: var(--teal); }
+.cert-list .cert-link { display: block; width: fit-content; margin-top: .3rem; font-size: .82rem; font-weight: 700; color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
 .edu-list .when.live { background: var(--lime-soft); color: var(--ink); padding: .2rem .6rem; border-radius: 999px; }
 .lang-list { display: grid; gap: .5rem; }
 .lang-list li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; font-weight: 700; }
@@ -275,6 +276,8 @@ h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.05; font-weight: 80
 .card .meta { font-size: .8rem; font-weight: 700; color: var(--teal); }
 .card p { color: var(--muted); font-size: .96rem; }
 .card .chips { margin-top: auto; padding-top: .4rem; }
+.card .card-link { align-self: flex-start; font-size: .88rem; font-weight: 700; color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+.card .card-link:hover, .card .card-link:focus-visible { text-decoration-thickness: 2px; }
 .comm-top { display: flex; gap: .9rem; align-items: center; }
 .comm-badge { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; font-weight: 800; font-size: .95rem; color: #fff; background: var(--navy); }
 .comm-badge.t-community { background: var(--teal); }

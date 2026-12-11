@@ -37,14 +37,19 @@ window.DATA = {
   // cat: security | product | design | data
   projects: [
     { id: "talentoit", cat: ["security", "data", "web"], stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "GA4", "Power BI"], featured: true },
-    { id: "potrero", cat: ["web", "data"], stack: ["FastAPI", "SQLAlchemy", "React", "Tailwind", "Gemini API", "JWT"], featured: true },
+    { id: "potrero", cat: ["web", "data"], stack: ["FastAPI", "SQLAlchemy", "React", "Tailwind", "Gemini API", "JWT"], featured: true, url: "https://empleos.potrerodigital.org" },
+    { id: "nira", cat: ["security", "web", "design"], stack: ["Figma", "Next.js", "Tailwind", "35 tests", "Ley 25.326"] },
     { id: "whatsapp", cat: ["security", "web"], stack: ["FastAPI", "WhatsApp Cloud API", "Webhooks", "Opt-in / GDPR"] },
     { id: "matcher", cat: ["data", "web"], stack: ["Node.js", "Prisma", "PostgreSQL", "pdf-parse"] },
-    { id: "preciar", cat: ["web", "design"], stack: ["Next.js", "TypeScript", "Tailwind", "Zod", "Decimal.js", "Vitest"] },
-    { id: "novamarket", cat: ["web", "design"], stack: ["React", "Vite", "Jira", "Netlify"] },
-    { id: "ecobite", cat: ["design"], stack: ["Figma", "UI Kit", "Prototipo", "Trello / Notion"] },
-    { id: "urbanfix", cat: ["design"], stack: ["Figma", "Jira", "Confluence"] },
+    { id: "preciar", cat: ["web", "design"], stack: ["Next.js", "TypeScript", "Tailwind", "Better Auth", "Drizzle", "Vitest"] },
+    { id: "ecobite", cat: ["design", "web", "security"], stack: ["Figma", "React", "WCAG", "QA", "P0–P3"] },
+    { id: "urbanfix", cat: ["design", "security"], stack: ["Figma", "Design System", "Prototipo", "Jira", "WCAG"] },
+    { id: "novamarket", cat: ["web", "design", "security"], stack: ["React", "Vite", "Jira", "Code review", "QA"] },
+    { id: "skillup", cat: ["design", "data"], stack: ["Figma", "Branding", "KPIs", "SQL"] },
+    { id: "acompanar", cat: ["design"], stack: ["Figma", "FigJam", "Card sorting", "Prototipo"] },
+    { id: "comms", cat: ["design"], stack: ["Reels", "Guidde", "Narración", "Copywriting"] },
     { id: "teaser", cat: ["design"], stack: ["Animación", "Guion", "Diapositivas", "Narración"] },
+    { id: "botoneras", cat: ["security", "data"], stack: ["JavaScript", "SheetJS", "docx.js", "Excel / VBA"] },
     { id: "grc", cat: ["security", "data"], stack: ["SAP GRC", "SoD", "Excel", "Power BI"] }
   ],
 
@@ -52,13 +57,23 @@ window.DATA = {
     { id: "unsam-lic", org: "UNSAM", when: "inProgress" },
     { id: "cyber", org: "Potrero Digital", when: "inProgress" },
     { id: "soc", org: "DOJO + WoSec", when: "inProgress" },
-    { id: "qa", org: "Globant — Escuela de Innovación & Tecnología", when: "inProgress" },
+    { id: "qa", org: "Globant — Escuela de Innovación & Tecnología", when: "2026" },
     { id: "data", org: "Ministerio de Educación + Potrero Digital", when: "2026" },
     { id: "uxui", org: "Potrero Digital · Talento Tech", when: "2026" },
     { id: "rrhh", org: "UNSAM", when: "2019" },
     { id: "mkt", org: "UNSAM", when: "2018" },
     { id: "pymes", org: "UNSAM", when: "2017" },
     { id: "utn", org: "UTN", when: "2014" }
+  ],
+
+  certs: [
+    { id: "grc", org: "Instituto de Auditores Internos de Argentina", when: "2026", img: "assets/certificados/conferencia-grc-iaia.jpg" },
+    { id: "tecnokeeper", org: "TecnoKeeper", when: "2026", img: "assets/certificados/tecnokeeper-ciberseguridad.jpg" },
+    { id: "hotfixer", org: "Ekoparty", when: "2026", img: "assets/certificados/ekoparty-hotfixer.jpg" },
+    { id: "saiaconf", org: "SAIA", when: "2026", img: "assets/certificados/saiaconf-2026-voluntariado.jpg" },
+    { id: "ekoparty", org: "Ekoparty", when: "2026", img: "assets/certificados/ekoparty-asistencia.jpg" },
+    { id: "inteki", org: "Intec Software · #TalentoIT", when: "2026", img: "assets/certificados/inteki-ia-intec.jpg" },
+    { id: "prompteando", org: "CheCopilot · STEAM Girls · whatIDO_", when: "2026", img: "assets/certificados/prompteando-data.jpg" }
   ],
 
   next: [
@@ -93,7 +108,7 @@ window.T = {
       title: "Perfil",
       lead: "Auditoría con mirada de producto.",
       p1: "Tengo experiencia en auditoría interna y operativa, control de procesos y análisis de riesgos, incluida la revisión de accesos, roles y Segregación de Deberes (SoD) en SAP GRC. Analizo operaciones y documentación respaldatoria para detectar desvíos, revisar controles y aportar evidencia para la toma de decisiones.",
-      p2: "Lo combino con documentación de procesos, seguimiento de indicadores y automatización de reportes. Hoy trabajo en procesos y desarrollos digitales para empleabilidad en Fundación Compromiso, profundizo mi formación en ciberseguridad y SOC, y apunto a crecer en Gobierno, Riesgo y Cumplimiento (GRC).",
+      p2: "Lo combino con documentación de procesos, seguimiento de indicadores y automatización de reportes. Hoy trabajo en procesos y desarrollos digitales para empleabilidad en Fundación Compromiso, participo en equipos de producto (en Talently Lab como UX/UI, frontend, QA y auditoría, y en Innova Lab como frontend), profundizo mi formación en ciberseguridad y SOC, y apunto a crecer en Gobierno, Riesgo y Cumplimiento (GRC).",
       facts: [
         ["Foco", "GRC y riesgo tecnológico"],
         ["Base", "Gral. San Martín, Buenos Aires"],
@@ -108,7 +123,7 @@ window.T = {
         { t: "Seguridad y accesos", i: ["SAP GRC", "Parametrización de usuarios y de seguridad en SAP", "Usuarios, roles y accesos", "Segregación de Deberes (SoD)", "Google Workspace", "FortiEMS y Trend Micro", "Gestión de vulnerabilidades", "Atención a usuarios", "Active Directory, NTFS y GPO (conocimientos)", "Portal privado con magic link", "Tokens con vencimiento"] },
         { t: "Procesos y gobernanza", i: ["Relevamiento y mejora de procesos", "Procedimientos y manuales", "Circuitos y puntos de control", "Indicadores de gestión"] },
         { t: "Datos y reporting", i: ["Excel avanzado", "Power BI", "Tableros e indicadores", "Automatización de reportes", "GA4", "Python/pandas y SQL (en formación)"] },
-        { t: "Producto y desarrollo", i: ["React · JavaScript/TypeScript", "Node.js · PostgreSQL · FastAPI", "Git", "Diseño UX/UI en Figma"] },
+        { t: "Producto y desarrollo", i: ["React · JavaScript/TypeScript", "Node.js · PostgreSQL · FastAPI", "Git", "Diseño UX/UI en Figma", "Next.js · Vitest", "QA: casos de prueba, regresión y smoke tests", "Accesibilidad (WCAG)"] },
         { t: "Marcos de referencia", i: ["ISO 27001", "COBIT", "ITIL", "Normativa BCRA"] }
       ]
     },
@@ -148,13 +163,18 @@ window.T = {
       filters: { all: "Todos", security: "Seguridad y GRC", web: "Desarrollo web", data: "Datos", design: "UX/UI" },
       items: {
         talentoit: { name: "TalentoIT — Feria Virtual de Empleo Tech", role: "Desarrollo y analítica · Potrero Digital / Fundación Compromiso", desc: "Portal privado donde las empresas acceden a CVs por magic link con token de vencimiento. Dashboard en GA4 con más de 25.000 visitas, 9.400 registros y 18 empresas participantes." },
-        potrero: { name: "Potrero Empleos — postulación con IA", role: "Producto y desarrollo full-stack", desc: "Los candidatos suben su CV y una IA precarga el formulario; las empresas filtran, exportan y hacen matching contra sus búsquedas. Cuatro tipos de usuario con JWT y login de candidatos con Google." },
+        potrero: { name: "Potrero Empleos — bolsa de trabajo con IA", role: "Producto y desarrollo full-stack · en producción", desc: "La bolsa de trabajo de Potrero Digital, en línea en empleos.potrerodigital.org. Los candidatos suben su CV y una IA precarga el formulario; las empresas filtran, exportan y hacen matching contra sus búsquedas. Cuatro tipos de usuario con JWT y login de candidatos con Google." },
         whatsapp: { name: "Bot de WhatsApp para candidatos", role: "Backend e integración", desc: "Servicio independiente y reutilizable que avisa a los candidatos con consentimiento explícito (opt-in), plantillas aprobadas, webhook de Meta, panel propio y baja de datos a pedido." },
         matcher: { name: "Matcher de CVs", role: "Backend y datos", desc: "Motor que lee los CVs del almacenamiento, extrae el texto, lo guarda en caché y rankea a los candidatos por coincidencia de skills contra cada vacante, sobre toda la base." },
-        preciar: { name: "PRECIAR — calculadora de costos y punto de equilibrio", role: "Frontend · InnovaLab", desc: "Calculadora inteligente de costos, precios y punto de equilibrio para emprendedores: carga guiada en 5 pasos, importes con aritmética decimal exacta y manejo visual de casos no viables." },
-        novamarket: { name: "NovaMarket PYME", role: "Frontend · Talently Lab", desc: "E-commerce para PyMEs: autenticación y registro, sistema de diseño, documentación de componentes y pruebas end-to-end, trabajando con Jira y pull requests." },
-        ecobite: { name: "EcoBite", role: "UX/UI · Talently Lab", desc: "Marketplace de productos sustentables. Wireframes, flujos de usuario, UI Kit, prototipo de alta fidelidad en escritorio y mobile, estados vacíos y de error, en dos células de trabajo." },
-        urbanfix: { name: "UrbanFix y NovaMarket (diseño)", role: "UX/UI · Talently Lab", desc: "Diseño de interfaces y prototipos para equipos multidisciplinarios con QA, backend y frontend, coordinando entregables y dailies." },
+        preciar: { name: "PRECIAR — calculadora de costos y punto de equilibrio", role: "Frontend · Innova Lab", desc: "Calculadora de costos, precios y punto de equilibrio para emprendedores: carga guiada en 5 pasos, tres modos (por lote, por unidad y reventa), aritmética decimal exacta, cuenta de usuario, «Mis cálculos», simulador por pestañas, exportación a PDF y onboarding." },
+        novamarket: { name: "NovaMarket — e-commerce para PyMEs", role: "Frontend y revisión de código · Talently Lab (2 grupos)", desc: "Implementé las correcciones de diseño del catálogo, favoritos, filtros móviles y footer, diagnostiqué fallas de integración continua y ejecuté casos de prueba. En el segundo grupo hice la revisión final de UI y la revisión de un pull request con 12 hallazgos de accesibilidad y seguridad." },
+        ecobite: { name: "EcoBite — rescate de alimentos", role: "UX/UI, frontend y QA · Talently Lab (2 grupos)", desc: "App que conecta locales con excedentes de comida y clientes. Diseñé 36 pantallas en Figma en cuatro flujos (cliente, móvil, restaurante y administración), con checkout, paneles y tablero de impacto de CO₂; sumé mejoras de accesibilidad en el front e hice QA y auditorías con hallazgos priorizados de P0 a P3." },
+        urbanfix: { name: "UrbanFix — servicios técnicos a domicilio", role: "UX/UI y auditoría · Talently Lab (2 grupos)", desc: "Sistema de diseño y alta fidelidad en Figma con un prototipo de 45 conexiones. En el segundo grupo, diseño completo desde cero (cliente, técnico y administrador), identidad y paleta accesible, Design QA del frontend y una auditoría de seguridad informada en forma privada a la coordinación." },
+        skillup: { name: "SkillUp Campus — plataforma de cursos", role: "UX/UI y marketing · Talently Lab", desc: "Banner principal, íconos, estados de carga y vacío, portadas de cursos y propuestas de identidad listos para desarrollo; plan de medición con 4 KPIs, eventos de frontend y consultas SQL; y la presentación del equipo para la demo." },
+        nira: { name: "NIRA HR — reclutamiento accesible", role: "Producto, análisis funcional, QA, GRC y diseño", desc: "Plataforma que conecta postulantes con consultoras. Auditoría inicial, 14 pantallas en Figma, backend y frontend con 35 pruebas automatizadas, y retención de datos personales limitada a 90 días. Demo en noviembre de 2026." },
+        acompanar: { name: "AcompañAR — turnos y recetas en un solo lugar", role: "UX/UI · proyecto final del curso", desc: "App para que las personas mayores organicen sus turnos médicos y recetas. Arquitectura de información con card sorting, flujos en FigJam, prototipo navegable en Figma e informe en formato caso de estudio." },
+        comms: { name: "Campaña de difusión de TalentoIT", role: "Contenido y multimedia · Potrero Digital", desc: "Reels para Instagram, teasers con narración y música, tutoriales paso a paso con Guidde para inscribirse y participar de los talleres, placas para las empresas participantes y textos para redes y LinkedIn." },
+        botoneras: { name: "Botoneras de control de calidad y auditoría", role: "Auditoría operativa y automatización", desc: "Herramientas web que leen planillas de Excel en vivo, clasifican pesos por rango (empanadas, medialunas y bandejas) y generan el informe de auditoría en Word sin conexión. Se suman informes de flota e higiene con la estructura hallazgo, evidencia, riesgo y recomendación." },
         teaser: { name: "Teaser y presentación de Potrero Empleos", role: "Comunicación y diseño", desc: "Guion, diapositivas, narración y teaser animado para presentar el sistema de postulación de forma clara a públicos no técnicos." },
         grc: { name: "Tableros de controles y SoD", role: "Auditoría y datos · Marfrig / Gastrobsas", desc: "Revisión de accesos y conflictos de Segregación de Deberes en SAP GRC, y automatización de hallazgos e indicadores para monitorear acciones correctivas." }
       }
@@ -177,6 +197,17 @@ window.T = {
       title: "Formación",
       langsTitle: "Idiomas",
       inProgress: "En curso",
+      certsTitle: "Certificados",
+      certsView: "Ver certificado",
+      certs: {
+        grc: "Conferencia GRC 2026 · Gobierno, Riesgo y Compliance (4,8 CPE)",
+        tecnokeeper: "Fundamentos de Ciberseguridad Desde Cero · Cohorte 1",
+        hotfixer: "Voluntaria (Hotfixer) · Ekoparty Security Conference 2026",
+        saiaconf: "Voluntaria · SAIAConf 26, conferencia de inteligencia artificial",
+        ekoparty: "Asistente · Ekoparty Security Conference 2026",
+        inteki: "Desafío INTEKI IA · feria de empleo #TalentoIT 2026",
+        prompteando: "Asistencia en vivo · Prompteando Data"
+      },
       items: {
         "unsam-lic": "Licenciatura en Gestión y Administración de Empresas (estudiante avanzada)",
         cyber: "Ciberseguridad",
@@ -225,7 +256,7 @@ window.T = {
       title: "About",
       lead: "Audit with a product mindset.",
       p1: "I have experience in internal and operational audit, process control and risk analysis, including reviews of access, roles and Segregation of Duties (SoD) in SAP GRC. I analyse transactions and supporting documentation to detect deviations, review controls and provide evidence for decision-making.",
-      p2: "I combine this with process documentation, KPI tracking and report automation. Today I work on processes and digital developments for employability at Fundación Compromiso, I am deepening my training in cybersecurity and SOC, and I am aiming to grow in Governance, Risk and Compliance (GRC).",
+      p2: "I combine this with process documentation, KPI tracking and report automation. Today I work on processes and digital developments for employability at Fundación Compromiso, I work on product teams (UX/UI, frontend, QA and audit at Talently Lab, and frontend at Innova Lab), I am deepening my training in cybersecurity and SOC, and I am aiming to grow in Governance, Risk and Compliance (GRC).",
       facts: [
         ["Focus", "GRC and technology risk"],
         ["Based in", "Gral. San Martín, Buenos Aires"],
@@ -240,7 +271,7 @@ window.T = {
         { t: "Security and access", i: ["SAP GRC", "User and security parameterisation in SAP", "Users, roles and access reviews", "Segregation of Duties (SoD)", "Google Workspace", "FortiEMS and Trend Micro", "Vulnerability management", "User support", "Active Directory, NTFS and GPO (knowledge)", "Private portal with magic links", "Expiring tokens"] },
         { t: "Process and governance", i: ["Process mapping and improvement", "Procedures and manuals", "Workflows and control points", "Management indicators"] },
         { t: "Data and reporting", i: ["Advanced Excel", "Power BI", "Dashboards and KPIs", "Report automation", "GA4", "Python/pandas and SQL (learning)"] },
-        { t: "Product and development", i: ["React · JavaScript/TypeScript", "Node.js · PostgreSQL · FastAPI", "Git", "UX/UI design in Figma"] },
+        { t: "Product and development", i: ["React · JavaScript/TypeScript", "Node.js · PostgreSQL · FastAPI", "Git", "UX/UI design in Figma", "Next.js · Vitest", "QA: test cases, regression and smoke tests", "Accessibility (WCAG)"] },
         { t: "Reference frameworks", i: ["ISO 27001", "COBIT", "ITIL", "BCRA regulations"] }
       ]
     },
@@ -280,13 +311,18 @@ window.T = {
       filters: { all: "All", security: "Security & GRC", web: "Web development", data: "Data", design: "UX/UI" },
       items: {
         talentoit: { name: "TalentoIT — Virtual Tech Job Fair", role: "Development and analytics · Potrero Digital / Fundación Compromiso", desc: "A private portal where companies access CVs via magic links with expiring tokens. GA4 dashboard with over 25,000 visits, 9,400 sign-ups and 18 participating companies." },
-        potrero: { name: "Potrero Empleos — AI-assisted applications", role: "Product and full-stack development", desc: "Candidates upload a CV and an AI pre-fills the application form; companies filter, export and match against their openings. Four user types with JWT and Google login for candidates." },
+        potrero: { name: "Potrero Empleos — AI-assisted job board", role: "Product and full-stack development · in production", desc: "Potrero Digital's job board, live at empleos.potrerodigital.org. Candidates upload their CV and an AI pre-fills the form; companies filter, export and match candidates against their openings. Four user types with JWT and Google sign-in for candidates." },
         whatsapp: { name: "WhatsApp bot for candidates", role: "Backend and integration", desc: "A standalone, reusable service that notifies candidates with explicit consent (opt-in), approved templates, a Meta webhook, its own admin panel and data deletion on request." },
         matcher: { name: "CV Matcher", role: "Backend and data", desc: "An engine that reads CVs from storage, extracts the text, caches it and ranks candidates by skill match against each opening, across the entire database." },
-        preciar: { name: "PRECIAR — cost and break-even calculator", role: "Frontend · InnovaLab", desc: "A smart calculator for costs, prices and break-even for entrepreneurs: a 5-step guided data entry, exact decimal arithmetic for amounts, and clear handling of non-viable cases." },
-        novamarket: { name: "NovaMarket PYME", role: "Frontend · Talently Lab", desc: "E-commerce for small businesses: authentication and sign-up, design system, component documentation and end-to-end tests, working with Jira and pull requests." },
-        ecobite: { name: "EcoBite", role: "UX/UI · Talently Lab", desc: "A marketplace for sustainable products. Wireframes, user flows, UI kit, high-fidelity prototype for desktop and mobile, empty and error states, across two working teams." },
-        urbanfix: { name: "UrbanFix and NovaMarket (design)", role: "UX/UI · Talently Lab", desc: "Interface design and prototypes for cross-functional teams with QA, backend and frontend, coordinating deliverables and dailies." },
+        preciar: { name: "PRECIAR — cost and break-even calculator", role: "Frontend · Innova Lab", desc: "A cost, price and break-even calculator for entrepreneurs: 5-step guided data entry, three modes (by batch, by unit and resale), exact decimal arithmetic, user accounts, \"My calculations\", a tabbed simulator, PDF export and onboarding." },
+        novamarket: { name: "NovaMarket — e-commerce for small businesses", role: "Frontend and code review · Talently Lab (2 teams)", desc: "I implemented the design fixes for the catalogue, favourites, mobile filters and footer, diagnosed CI failures and ran test cases. In the second team I did the final UI review and reviewed a pull request with 12 accessibility and security findings." },
+        ecobite: { name: "EcoBite — food rescue", role: "UX/UI, frontend and QA · Talently Lab (2 teams)", desc: "An app that connects shops with surplus food and customers. I designed 36 screens in Figma across four flows (customer, mobile, restaurant and admin), with checkout, dashboards and a CO₂ impact board; added accessibility improvements to the frontend and ran QA and audits with findings prioritised from P0 to P3." },
+        urbanfix: { name: "UrbanFix — home repair services", role: "UX/UI and audit · Talently Lab (2 teams)", desc: "Design system and high-fidelity screens in Figma with a 45-connection prototype. In the second team, a complete design from scratch (customer, technician and admin), brand identity and an accessible palette, frontend design QA and a security audit reported privately to the coordinators." },
+        skillup: { name: "SkillUp Campus — course platform", role: "UX/UI and marketing · Talently Lab", desc: "Hero banner, icons, loading and empty states, course covers and identity proposals ready for development; a measurement plan with 4 KPIs, frontend events and SQL queries; and the team presentation for the demo." },
+        nira: { name: "NIRA HR — accessible recruiting", role: "Product, business analysis, QA, GRC and design", desc: "A platform that connects applicants with recruiting firms. Initial audit, 14 screens in Figma, backend and frontend with 35 automated tests, and personal-data retention limited to 90 days. Demo in November 2026." },
+        acompanar: { name: "AcompañAR — appointments and prescriptions in one place", role: "UX/UI · course final project", desc: "An app that helps older adults manage their medical appointments and prescriptions. Information architecture with card sorting, flows in FigJam, a clickable Figma prototype and a case-study report." },
+        comms: { name: "TalentoIT outreach campaign", role: "Content and multimedia · Potrero Digital", desc: "Instagram reels, teasers with voice-over and music, step-by-step Guidde tutorials for signing up and joining the workshops, cards for the participating companies, and copy for social media and LinkedIn." },
+        botoneras: { name: "Quality-control and audit dashboards", role: "Operational audit and automation", desc: "Web tools that read Excel workbooks live, classify weights by range (empanadas, croissants and trays) and generate the audit report in Word, offline. Plus fleet and hygiene reports structured as finding, evidence, risk and recommendation." },
         teaser: { name: "Potrero Empleos teaser and pitch", role: "Communication and design", desc: "Script, slides, narration and an animated teaser to present the application system clearly to non-technical audiences." },
         grc: { name: "Controls and SoD dashboards", role: "Audit and data · Marfrig / Gastrobsas", desc: "Review of access and Segregation of Duties conflicts in SAP GRC, plus automation of findings and KPIs to monitor corrective actions." }
       }
@@ -309,6 +345,17 @@ window.T = {
       title: "Education",
       langsTitle: "Languages",
       inProgress: "In progress",
+      certsTitle: "Certificates",
+      certsView: "View certificate",
+      certs: {
+        grc: "GRC Conference 2026 · Governance, Risk and Compliance (4.8 CPE)",
+        tecnokeeper: "Cybersecurity Fundamentals from Scratch · Cohort 1",
+        hotfixer: "Volunteer (Hotfixer) · Ekoparty Security Conference 2026",
+        saiaconf: "Volunteer · SAIAConf 26, artificial intelligence conference",
+        ekoparty: "Attendee · Ekoparty Security Conference 2026",
+        inteki: "INTEKI AI Challenge · #TalentoIT 2026 job fair",
+        prompteando: "Live attendance · Prompteando Data"
+      },
       items: {
         "unsam-lic": "BA in Business Management and Administration (advanced student)",
         cyber: "Cybersecurity",
@@ -357,7 +404,7 @@ window.T = {
       title: "Profil",
       lead: "L'audit avec un regard produit.",
       p1: "J'ai de l'expérience en audit interne et opérationnel, en contrôle des processus et en analyse des risques, y compris la revue des accès, des rôles et de la séparation des tâches (SoD) dans SAP GRC. J'analyse les opérations et les pièces justificatives pour repérer les écarts, vérifier les contrôles et apporter des preuves à la prise de décision.",
-      p2: "J'y associe la documentation des processus, le suivi des indicateurs et l'automatisation des rapports. Aujourd'hui, je travaille sur des processus et des développements numériques pour l'employabilité à la Fundación Compromiso, je renforce ma formation en cybersécurité et en SOC, et je vise une évolution en gouvernance, risques et conformité (GRC).",
+      p2: "J'y associe la documentation des processus, le suivi des indicateurs et l'automatisation des rapports. Aujourd'hui, je travaille sur des processus et des développements numériques pour l'employabilité à la Fundación Compromiso, je participe à des équipes produit (UX/UI, frontend, QA et audit chez Talently Lab, et frontend chez Innova Lab), je renforce ma formation en cybersécurité et en SOC, et je vise une évolution en gouvernance, risques et conformité (GRC).",
       facts: [
         ["Focus", "GRC et risque technologique"],
         ["Basée à", "Gral. San Martín, Buenos Aires"],
@@ -372,7 +419,7 @@ window.T = {
         { t: "Sécurité et accès", i: ["SAP GRC", "Paramétrage des utilisateurs et de la sécurité dans SAP", "Revue des utilisateurs, rôles et accès", "Séparation des tâches (SoD)", "Google Workspace", "FortiEMS et Trend Micro", "Gestion des vulnérabilités", "Assistance aux utilisateurs", "Active Directory, NTFS et GPO (connaissances)", "Portail privé par lien magique", "Jetons à durée limitée"] },
         { t: "Processus et gouvernance", i: ["Cartographie et amélioration des processus", "Procédures et manuels", "Circuits et points de contrôle", "Indicateurs de gestion"] },
         { t: "Données et reporting", i: ["Excel avancé", "Power BI", "Tableaux de bord et indicateurs", "Automatisation des rapports", "GA4", "Python/pandas et SQL (en formation)"] },
-        { t: "Produit et développement", i: ["React · JavaScript/TypeScript", "Node.js · PostgreSQL · FastAPI", "Git", "Design UX/UI sur Figma"] },
+        { t: "Produit et développement", i: ["React · JavaScript/TypeScript", "Node.js · PostgreSQL · FastAPI", "Git", "Design UX/UI sur Figma", "Next.js · Vitest", "QA : cas de test, non-régression et smoke tests", "Accessibilité (WCAG)"] },
         { t: "Référentiels", i: ["ISO 27001", "COBIT", "ITIL", "Réglementation BCRA"] }
       ]
     },
@@ -412,13 +459,18 @@ window.T = {
       filters: { all: "Tous", security: "Sécurité et GRC", web: "Développement web", data: "Données", design: "UX/UI" },
       items: {
         talentoit: { name: "TalentoIT — Foire virtuelle de l'emploi tech", role: "Développement et analytique · Potrero Digital / Fundación Compromiso", desc: "Portail privé où les entreprises accèdent aux CV par lien magique à jeton expirable. Tableau de bord GA4 : plus de 25 000 visites, 9 400 inscriptions et 18 entreprises participantes." },
-        potrero: { name: "Potrero Empleos — candidatures assistées par IA", role: "Produit et développement full-stack", desc: "Les candidats déposent leur CV et une IA préremplit le formulaire ; les entreprises filtrent, exportent et font du matching avec leurs offres. Quatre types d'utilisateurs avec JWT et connexion Google pour les candidats." },
+        potrero: { name: "Potrero Empleos — plateforme d'emploi assistée par IA", role: "Produit et développement full-stack · en production", desc: "La plateforme d'emploi de Potrero Digital, en ligne sur empleos.potrerodigital.org. Les candidats déposent leur CV et une IA préremplit le formulaire ; les entreprises filtrent, exportent et font du matching avec leurs offres. Quatre types d'utilisateurs avec JWT et connexion Google pour les candidats." },
         whatsapp: { name: "Bot WhatsApp pour les candidats", role: "Backend et intégration", desc: "Service indépendant et réutilisable qui prévient les candidats avec leur consentement explicite (opt-in), des modèles approuvés, un webhook Meta, un panneau d'administration et la suppression des données sur demande." },
         matcher: { name: "Matcher de CV", role: "Backend et données", desc: "Moteur qui lit les CV du stockage, en extrait le texte, le met en cache et classe les candidats selon la correspondance des compétences avec chaque offre, sur toute la base." },
-        preciar: { name: "PRECIAR — calculateur de coûts et de seuil de rentabilité", role: "Frontend · InnovaLab", desc: "Calculateur intelligent de coûts, de prix et de seuil de rentabilité pour les entrepreneurs : saisie guidée en 5 étapes, montants en arithmétique décimale exacte et gestion visuelle des cas non viables." },
-        novamarket: { name: "NovaMarket PYME", role: "Frontend · Talently Lab", desc: "E-commerce pour les PME : authentification et inscription, système de design, documentation des composants et tests de bout en bout, avec Jira et des pull requests." },
-        ecobite: { name: "EcoBite", role: "UX/UI · Talently Lab", desc: "Marketplace de produits durables. Wireframes, parcours utilisateurs, UI kit, prototype haute fidélité desktop et mobile, états vides et d'erreur, dans deux cellules de travail." },
-        urbanfix: { name: "UrbanFix et NovaMarket (design)", role: "UX/UI · Talently Lab", desc: "Conception d'interfaces et de prototypes pour des équipes pluridisciplinaires avec QA, backend et frontend, en coordonnant livrables et dailies." },
+        preciar: { name: "PRECIAR — calculateur de coûts et de seuil de rentabilité", role: "Frontend · Innova Lab", desc: "Calculateur de coûts, de prix et de seuil de rentabilité pour les entrepreneurs : saisie guidée en 5 étapes, trois modes (par lot, à l'unité et revente), arithmétique décimale exacte, compte utilisateur, « Mes calculs », simulateur à onglets, export PDF et onboarding." },
+        novamarket: { name: "NovaMarket — e-commerce pour les PME", role: "Frontend et revue de code · Talently Lab (2 équipes)", desc: "J'ai appliqué les corrections de design du catalogue, des favoris, des filtres mobiles et du pied de page, diagnostiqué des échecs d'intégration continue et exécuté des cas de test. Dans la seconde équipe, j'ai mené la revue finale de l'interface et la revue d'une pull request comportant 12 constats d'accessibilité et de sécurité." },
+        ecobite: { name: "EcoBite — lutte contre le gaspillage alimentaire", role: "UX/UI, frontend et QA · Talently Lab (2 équipes)", desc: "Une application qui met en relation des commerces ayant des invendus alimentaires et des clients. J'ai conçu 36 écrans sur Figma en quatre parcours (client, mobile, restaurant et administration), avec paiement, tableaux de bord et suivi de l'impact CO₂ ; j'ai ajouté des améliorations d'accessibilité au frontend et mené la QA et des audits avec des constats priorisés de P0 à P3." },
+        urbanfix: { name: "UrbanFix — services de dépannage à domicile", role: "UX/UI et audit · Talently Lab (2 équipes)", desc: "Système de design et maquettes haute fidélité sur Figma avec un prototype de 45 connexions. Dans la seconde équipe, conception complète à partir de zéro (client, technicien et administrateur), identité et palette accessible, design QA du frontend et audit de sécurité communiqué en privé à la coordination." },
+        skillup: { name: "SkillUp Campus — plateforme de cours", role: "UX/UI et marketing · Talently Lab", desc: "Bannière principale, icônes, états de chargement et vides, couvertures de cours et propositions d'identité prêts pour le développement ; plan de mesure avec 4 KPI, événements frontend et requêtes SQL ; et la présentation de l'équipe pour la démo." },
+        nira: { name: "NIRA HR — recrutement accessible", role: "Produit, analyse fonctionnelle, QA, GRC et design", desc: "Une plateforme qui met en relation candidats et cabinets de recrutement. Audit initial, 14 écrans sur Figma, backend et frontend avec 35 tests automatisés, et conservation des données personnelles limitée à 90 jours. Démo en novembre 2026." },
+        acompanar: { name: "AcompañAR — rendez-vous et ordonnances au même endroit", role: "UX/UI · projet de fin de formation", desc: "Une application qui aide les personnes âgées à gérer leurs rendez-vous médicaux et leurs ordonnances. Architecture de l'information par tri de cartes, parcours sur FigJam, prototype navigable sur Figma et rapport sous forme d'étude de cas." },
+        comms: { name: "Campagne de diffusion de TalentoIT", role: "Contenu et multimédia · Potrero Digital", desc: "Reels Instagram, teasers avec narration et musique, tutoriels pas à pas avec Guidde pour s'inscrire et participer aux ateliers, visuels pour les entreprises participantes et textes pour les réseaux sociaux et LinkedIn." },
+        botoneras: { name: "Tableaux de contrôle qualité et d'audit", role: "Audit opérationnel et automatisation", desc: "Des outils web qui lisent des classeurs Excel en direct, classent les poids par plage (empanadas, croissants et plateaux) et génèrent le rapport d'audit au format Word, hors ligne. S'y ajoutent des rapports de flotte et d'hygiène structurés en constat, preuve, risque et recommandation." },
         teaser: { name: "Teaser et présentation de Potrero Empleos", role: "Communication et design", desc: "Script, diapositives, narration et teaser animé pour présenter clairement le système de candidature à un public non technique." },
         grc: { name: "Tableaux de bord de contrôles et de SoD", role: "Audit et données · Marfrig / Gastrobsas", desc: "Revue des accès et des conflits de séparation des tâches dans SAP GRC, et automatisation des constats et des indicateurs pour suivre les actions correctives." }
       }
@@ -441,6 +493,17 @@ window.T = {
       title: "Formation",
       langsTitle: "Langues",
       inProgress: "En cours",
+      certsTitle: "Certificats",
+      certsView: "Voir le certificat",
+      certs: {
+        grc: "Conférence GRC 2026 · Gouvernance, risques et conformité (4,8 CPE)",
+        tecnokeeper: "Fondamentaux de la cybersécurité · Cohorte 1",
+        hotfixer: "Bénévole (Hotfixer) · Ekoparty Security Conference 2026",
+        saiaconf: "Bénévole · SAIAConf 26, conférence sur l’intelligence artificielle",
+        ekoparty: "Participante · Ekoparty Security Conference 2026",
+        inteki: "Défi INTEKI IA · salon de l’emploi #TalentoIT 2026",
+        prompteando: "Participation en direct · Prompteando Data"
+      },
       items: {
         "unsam-lic": "Licence en gestion et administration des entreprises (étudiante avancée)",
         cyber: "Cybersécurité",
@@ -489,7 +552,7 @@ window.T = {
       title: "Profil",
       lead: "Prüfung mit Produktdenken.",
       p1: "Ich habe Erfahrung in der internen und operativen Revision, in der Prozesskontrolle und der Risikoanalyse, einschließlich der Prüfung von Zugriffen, Rollen und Funktionstrennung (SoD) in SAP GRC. Ich analysiere Vorgänge und Belege, um Abweichungen zu erkennen, Kontrollen zu prüfen und Entscheidungen mit Nachweisen zu untermauern.",
-      p2: "Dazu kommen Prozessdokumentation, Kennzahlenverfolgung und die Automatisierung von Berichten. Heute arbeite ich bei der Fundación Compromiso an Prozessen und digitalen Entwicklungen für Beschäftigungsfähigkeit, vertiefe meine Weiterbildung in Cybersicherheit und SOC und möchte im Bereich Governance, Risk und Compliance (GRC) wachsen.",
+      p2: "Dazu kommen Prozessdokumentation, Kennzahlenverfolgung und die Automatisierung von Berichten. Heute arbeite ich bei der Fundación Compromiso an Prozessen und digitalen Entwicklungen für Beschäftigungsfähigkeit, arbeite in Produktteams mit (UX/UI, Frontend, QA und Audit bei Talently Lab, Frontend bei Innova Lab), vertiefe meine Weiterbildung in Cybersicherheit und SOC und möchte im Bereich Governance, Risk und Compliance (GRC) wachsen.",
       facts: [
         ["Fokus", "GRC und Technologierisiko"],
         ["Standort", "Gral. San Martín, Buenos Aires"],
@@ -504,7 +567,7 @@ window.T = {
         { t: "Sicherheit und Zugriffe", i: ["SAP GRC", "Parametrierung von Benutzern und Sicherheit in SAP", "Prüfung von Benutzern, Rollen und Zugriffen", "Funktionstrennung (SoD)", "Google Workspace", "FortiEMS und Trend Micro", "Schwachstellenmanagement", "Benutzerbetreuung", "Active Directory, NTFS und GPO (Kenntnisse)", "Privates Portal mit Magic Link", "Token mit Ablaufdatum"] },
         { t: "Prozesse und Governance", i: ["Prozessaufnahme und -verbesserung", "Verfahren und Handbücher", "Arbeitsabläufe und Kontrollpunkte", "Steuerungskennzahlen"] },
         { t: "Daten und Reporting", i: ["Excel (fortgeschritten)", "Power BI", "Dashboards und Kennzahlen", "Automatisierung von Berichten", "GA4", "Python/pandas und SQL (in Weiterbildung)"] },
-        { t: "Produkt und Entwicklung", i: ["React · JavaScript/TypeScript", "Node.js · PostgreSQL · FastAPI", "Git", "UX/UI-Design in Figma"] },
+        { t: "Produkt und Entwicklung", i: ["React · JavaScript/TypeScript", "Node.js · PostgreSQL · FastAPI", "Git", "UX/UI-Design in Figma", "Next.js · Vitest", "QA: Testfälle, Regressions- und Smoke-Tests", "Barrierefreiheit (WCAG)"] },
         { t: "Referenzrahmen", i: ["ISO 27001", "COBIT", "ITIL", "BCRA-Vorschriften"] }
       ]
     },
@@ -544,13 +607,18 @@ window.T = {
       filters: { all: "Alle", security: "Sicherheit & GRC", web: "Webentwicklung", data: "Daten", design: "UX/UI" },
       items: {
         talentoit: { name: "TalentoIT — Virtuelle Tech-Jobmesse", role: "Entwicklung und Analytik · Potrero Digital / Fundación Compromiso", desc: "Ein privates Portal, in dem Unternehmen per Magic Link mit ablaufendem Token auf Lebensläufe zugreifen. GA4-Dashboard mit über 25.000 Besuchen, 9.400 Registrierungen und 18 teilnehmenden Unternehmen." },
-        potrero: { name: "Potrero Empleos — Bewerbung mit KI", role: "Produkt und Full-Stack-Entwicklung", desc: "Kandidaten laden ihren Lebenslauf hoch und eine KI füllt das Formular vor; Unternehmen filtern, exportieren und matchen gegen ihre Stellen. Vier Benutzertypen mit JWT und Google-Login für Kandidaten." },
+        potrero: { name: "Potrero Empleos — KI-gestützte Jobbörse", role: "Produkt und Full-Stack-Entwicklung · im Betrieb", desc: "Die Jobbörse von Potrero Digital, live unter empleos.potrerodigital.org. Bewerbende laden ihren Lebenslauf hoch und eine KI füllt das Formular vor; Unternehmen filtern, exportieren und gleichen Profile mit ihren Stellen ab. Vier Nutzertypen mit JWT und Google-Anmeldung für Bewerbende." },
         whatsapp: { name: "WhatsApp-Bot für Kandidaten", role: "Backend und Integration", desc: "Ein eigenständiger, wiederverwendbarer Dienst, der Kandidaten mit ausdrücklicher Einwilligung (Opt-in) benachrichtigt – mit genehmigten Vorlagen, Meta-Webhook, eigenem Panel und Datenlöschung auf Anfrage." },
         matcher: { name: "CV-Matcher", role: "Backend und Daten", desc: "Eine Engine, die Lebensläufe aus dem Speicher liest, den Text extrahiert, zwischenspeichert und Kandidaten nach Skill-Übereinstimmung mit jeder Stelle über die gesamte Datenbank hinweg einstuft." },
-        preciar: { name: "PRECIAR — Kosten- und Break-even-Rechner", role: "Frontend · InnovaLab", desc: "Ein intelligenter Rechner für Kosten, Preise und Break-even für Gründerinnen und Gründer: geführte Eingabe in 5 Schritten, exakte Dezimalarithmetik für Beträge und klare Darstellung nicht tragfähiger Fälle." },
-        novamarket: { name: "NovaMarket PYME", role: "Frontend · Talently Lab", desc: "E-Commerce für kleine Unternehmen: Authentifizierung und Registrierung, Designsystem, Komponentendokumentation und End-to-End-Tests, mit Jira und Pull Requests." },
-        ecobite: { name: "EcoBite", role: "UX/UI · Talently Lab", desc: "Ein Marktplatz für nachhaltige Produkte. Wireframes, User Flows, UI-Kit, High-Fidelity-Prototyp für Desktop und Mobil, Leer- und Fehlerzustände – in zwei Arbeitsteams." },
-        urbanfix: { name: "UrbanFix und NovaMarket (Design)", role: "UX/UI · Talently Lab", desc: "Gestaltung von Oberflächen und Prototypen für interdisziplinäre Teams mit QA, Backend und Frontend, inklusive Koordination von Lieferobjekten und Dailies." },
+        preciar: { name: "PRECIAR — Kosten- und Break-even-Rechner", role: "Frontend · Innova Lab", desc: "Ein Rechner für Kosten, Preise und Break-even für Gründerinnen und Gründer: geführte Eingabe in 5 Schritten, drei Modi (pro Charge, pro Stück und Wiederverkauf), exakte Dezimalarithmetik, Benutzerkonto, „Meine Berechnungen“, Simulator mit Tabs, PDF-Export und Onboarding." },
+        novamarket: { name: "NovaMarket — E-Commerce für kleine Unternehmen", role: "Frontend und Code-Review · Talently Lab (2 Teams)", desc: "Ich habe die Design-Korrekturen für Katalog, Favoriten, mobile Filter und Footer umgesetzt, CI-Fehler analysiert und Testfälle ausgeführt. Im zweiten Team habe ich das abschließende UI-Review gemacht und einen Pull Request mit 12 Befunden zu Barrierefreiheit und Sicherheit geprüft." },
+        ecobite: { name: "EcoBite — Lebensmittelrettung", role: "UX/UI, Frontend und QA · Talently Lab (2 Teams)", desc: "Eine App, die Geschäfte mit überschüssigen Lebensmitteln und Kundschaft verbindet. Ich habe 36 Screens in Figma in vier Flows gestaltet (Kunde, Mobil, Restaurant und Administration), mit Checkout, Dashboards und CO₂-Impact-Board; dazu Verbesserungen der Barrierefreiheit im Frontend sowie QA und Audits mit Befunden priorisiert von P0 bis P3." },
+        urbanfix: { name: "UrbanFix — Handwerksdienste vor Ort", role: "UX/UI und Audit · Talently Lab (2 Teams)", desc: "Designsystem und High-Fidelity-Screens in Figma mit einem Prototyp mit 45 Verbindungen. Im zweiten Team ein komplettes Design von Grund auf (Kunde, Techniker und Administration), Markenidentität und barrierearme Farbpalette, Design-QA des Frontends und ein Sicherheitsaudit, vertraulich an die Koordination übermittelt." },
+        skillup: { name: "SkillUp Campus — Kursplattform", role: "UX/UI und Marketing · Talently Lab", desc: "Hero-Banner, Icons, Lade- und Leerzustände, Kurs-Cover und Identitätsvorschläge, bereit für die Entwicklung; ein Messkonzept mit 4 KPIs, Frontend-Events und SQL-Abfragen; und die Teampräsentation für die Demo." },
+        nira: { name: "NIRA HR — barrierearmes Recruiting", role: "Produkt, Fachanalyse, QA, GRC und Design", desc: "Eine Plattform, die Bewerbende mit Personalberatungen verbindet. Erstaudit, 14 Screens in Figma, Backend und Frontend mit 35 automatisierten Tests und eine auf 90 Tage begrenzte Speicherung personenbezogener Daten. Demo im November 2026." },
+        acompanar: { name: "AcompañAR — Termine und Rezepte an einem Ort", role: "UX/UI · Abschlussprojekt des Kurses", desc: "Eine App, mit der ältere Menschen ihre Arzttermine und Rezepte verwalten. Informationsarchitektur mit Card Sorting, Flows in FigJam, klickbarer Prototyp in Figma und ein Bericht als Fallstudie." },
+        comms: { name: "Kommunikationskampagne für TalentoIT", role: "Content und Multimedia · Potrero Digital", desc: "Instagram-Reels, Teaser mit Sprecherstimme und Musik, Schritt-für-Schritt-Tutorials mit Guidde zur Anmeldung und zu den Workshops, Grafiken für die teilnehmenden Unternehmen sowie Texte für Social Media und LinkedIn." },
+        botoneras: { name: "Dashboards für Qualitätskontrolle und Audit", role: "Operatives Audit und Automatisierung", desc: "Web-Tools, die Excel-Arbeitsmappen live einlesen, Gewichte nach Bereichen klassifizieren (Empanadas, Croissants und Bleche) und den Auditbericht offline als Word-Datei erzeugen. Dazu Flotten- und Hygieneberichte mit der Struktur Befund, Nachweis, Risiko und Empfehlung." },
         teaser: { name: "Teaser und Präsentation von Potrero Empleos", role: "Kommunikation und Design", desc: "Skript, Folien, Vertonung und animierter Teaser, um das Bewerbungssystem verständlich für nicht technisches Publikum vorzustellen." },
         grc: { name: "Dashboards für Kontrollen und SoD", role: "Revision und Daten · Marfrig / Gastrobsas", desc: "Prüfung von Zugriffen und SoD-Konflikten in SAP GRC sowie Automatisierung von Feststellungen und Kennzahlen zur Überwachung von Korrekturmaßnahmen." }
       }
@@ -573,6 +641,17 @@ window.T = {
       title: "Ausbildung",
       langsTitle: "Sprachen",
       inProgress: "Laufend",
+      certsTitle: "Zertifikate",
+      certsView: "Zertifikat ansehen",
+      certs: {
+        grc: "GRC-Konferenz 2026 · Governance, Risk & Compliance (4,8 CPE)",
+        tecnokeeper: "Grundlagen der Cybersicherheit · Kohorte 1",
+        hotfixer: "Freiwillige (Hotfixer) · Ekoparty Security Conference 2026",
+        saiaconf: "Freiwillige · SAIAConf 26, Konferenz für künstliche Intelligenz",
+        ekoparty: "Teilnehmerin · Ekoparty Security Conference 2026",
+        inteki: "INTEKI-KI-Challenge · Jobmesse #TalentoIT 2026",
+        prompteando: "Live-Teilnahme · Prompteando Data"
+      },
       items: {
         "unsam-lic": "Bachelor in Betriebswirtschaft und Unternehmensführung (fortgeschrittenes Studium)",
         cyber: "Cybersicherheit",
