@@ -232,6 +232,7 @@ window.T = {
       cvNote: "El PDF del CV está en español."
     },
     footer: "Hecho con cuidado en Buenos Aires.",
+    rights: "Fotos, videos y textos: todos los derechos reservados",
     top: "Volver arriba"
   },
 
@@ -380,6 +381,7 @@ window.T = {
       cvNote: "The CV PDF is in Spanish."
     },
     footer: "Made with care in Buenos Aires.",
+    rights: "Photos, videos and texts: all rights reserved",
     top: "Back to top"
   },
 
@@ -528,6 +530,7 @@ window.T = {
       cvNote: "Le CV en PDF est en espagnol."
     },
     footer: "Fait avec soin à Buenos Aires.",
+    rights: "Photos, vidéos et textes : tous droits réservés",
     top: "Retour en haut"
   },
 
@@ -676,6 +679,7 @@ window.T = {
       cvNote: "Der Lebenslauf als PDF ist auf Spanisch."
     },
     footer: "Mit Sorgfalt in Buenos Aires gemacht.",
+    rights: "Fotos, Videos und Texte: alle Rechte vorbehalten",
     top: "Nach oben"
   }
 };

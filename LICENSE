@@ -1,0 +1,73 @@
+Licencias de este repositorio / Licences for this repository
+=============================================================
+
+Este repositorio tiene tres partes con licencias distintas.
+This repository has three parts under different licences.
+
+
+1. Código del sitio — Licencia MIT / Site code — MIT License
+-----------------------------------------------------------
+
+Alcance / Scope: la estructura y la lógica del sitio — index.html, styles.css,
+app.js, copia.js, la lógica de los archivos *-content.js y la carpeta .github.
+No incluye los textos ni los datos personales de esos archivos (ver punto 2).
+
+MIT License
+
+Copyright (c) 2026 Carina Alejandra Luna
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+2. Contenido — Todos los derechos reservados / Content — All rights reserved
+---------------------------------------------------------------------------
+
+© 2026 Carina Alejandra Luna. Todos los derechos reservados.
+
+Alcance: las fotos, videos, reels e imágenes de la carpeta assets (salvo
+assets/fonts), la foto de perfil, los certificados, y los textos, la
+trayectoria y los datos personales de los archivos *-content.js y de la página.
+
+No se permite copiar, reproducir, modificar, publicar, redistribuir ni usar este
+contenido —incluido su uso para entrenar o alimentar sistemas de inteligencia
+artificial— sin autorización previa y por escrito de la titular. Se permite verlo
+en el sitio y compartir el enlace al sitio original:
+https://xandcari.github.io/carina-luna/
+
+Scope: the photos, videos, reels and images in the assets folder (except
+assets/fonts), the profile photo, the certificates, and the texts, career
+history and personal data in the *-content.js files and on the page.
+Copying, reproducing, modifying, publishing, redistributing or using this
+content — including using it to train or feed artificial intelligence systems —
+is not permitted without the owner's prior written permission. Viewing it on the
+site and sharing a link to the original site is permitted.
+
+Las marcas, logos y nombres de empresas, eventos y comunidades que aparecen en
+el sitio pertenecen a sus respectivos titulares.
+Trademarks, logos and names of companies, events and communities shown on the
+site belong to their respective owners.
+
+
+3. Tipografía / Font — SIL Open Font License 1.1
+------------------------------------------------
+
+assets/fonts/pjs-latin.woff2 y assets/fonts/pjs-latin-ext.woff2 son subconjuntos
+de Plus Jakarta Sans, Copyright 2020 The Plus Jakarta Sans Project Authors
+(https://github.com/tokotype/PlusJakartaSans), distribuida bajo la SIL Open Font
+License 1.1. El texto completo está en assets/fonts/OFL.txt.

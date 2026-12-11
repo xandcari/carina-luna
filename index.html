@@ -2,6 +2,9 @@
 <html lang="es" data-theme="dark">
 <head>
   <meta charset="utf-8">
+  <!-- Política de seguridad (CSP): solo se ejecutan los archivos del propio sitio y los dos scripts en línea de esta página,
+       identificados por su huella (sha256). Si se edita uno de esos scripts, hay que recalcular su huella acá. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-kWixj9vfL1M6IzvZXqmjVKdVjO7u8omSCgFOhMuJsSM=' 'sha256-EhfHa3c9ZLrz3/Grb2BesjDDkn5mHFtVb3AeLUdGNn0='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src https://ntfy.sh; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Carina Alejandra Luna — GRC, auditoría de sistemas y riesgo tecnológico</title>
   <meta name="description" content="Portfolio de Carina Alejandra Luna: GRC, auditoría de sistemas, SAP GRC, controles internos, datos y desarrollo de productos digitales.">
@@ -16,7 +19,7 @@
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2540'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23C9E86B'%3ECL%3C/text%3E%3C/svg%3E">
   <link rel="preload" href="assets/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=1791837237">
+  <link rel="stylesheet" href="styles.css?v=1796956720">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="ui.skip">Ir al contenido</a>
@@ -265,7 +268,7 @@
       </main>
 
       <footer class="site-footer">
-        <p>© <span id="year"></span> Carina Alejandra Luna · <span data-i18n="footer"></span> · <a href="#privacy" data-i18n="privacy.link">Privacidad</a></p>
+        <p>© <span id="year"></span> Carina Alejandra Luna · <span data-i18n="footer"></span> · <span data-i18n="rights"></span> · <a href="#privacy" data-i18n="privacy.link">Privacidad</a></p>
       </footer>
     </div>
   </div>
@@ -281,18 +284,18 @@
     <button type="button" class="lb-nav next" id="lbNext" aria-label="Siguiente">&#8250;</button>
   </dialog>
 
-  <noscript><p style="padding:1rem;text-align:center">Carina Alejandra Luna — GRC · caricariluna@gmail.com · <a href="https://www.linkedin.com/in/carina-alejandra-luna">LinkedIn</a></p></noscript>
+  <noscript><p class="noscript">Carina Alejandra Luna — GRC · caricariluna@gmail.com · <a href="https://www.linkedin.com/in/carina-alejandra-luna">LinkedIn</a></p></noscript>
 
   <script>/* si un archivo del sitio no carga (falla pasajera de la red), se reintenta una sola vez */
     window.addEventListener("error", function (e) {
       try { if (e.target && e.target.tagName === "SCRIPT" && !sessionStorage.getItem("cl-reintento")) { sessionStorage.setItem("cl-reintento", "1"); setTimeout(function () { location.reload(); }, 1200); } } catch (x) {}
     }, true);
   </script>
-  <script src="copia.js?v=1791837237"></script>
-  <script src="content.js?v=1791837237"></script>
-  <script src="comunidades-content.js?v=1791837237"></script>
-  <script src="privacidad-content.js?v=1791837237"></script>
-  <script src="habilidades-content.js?v=1791837237"></script>
-  <script src="app.js?v=1791837237"></script>
+  <script src="copia.js?v=1796956720"></script>
+  <script src="content.js?v=1796956720"></script>
+  <script src="comunidades-content.js?v=1796956720"></script>
+  <script src="privacidad-content.js?v=1796956720"></script>
+  <script src="habilidades-content.js?v=1796956720"></script>
+  <script src="app.js?v=1796956720"></script>
 </body>
 </html>

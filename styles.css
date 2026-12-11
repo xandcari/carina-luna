@@ -532,3 +532,9 @@ h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.05; font-weight: 80
   #railToggle { display: none; }
   .rail-top { min-height: 48px; padding-left: .45rem; }
 }
+
+/* aviso sin JavaScript (antes era estilo en línea; la CSP no permite estilos en línea) */
+.noscript { padding: 1rem; text-align: center; }
+
+/* en pantallas angostas, el botón "volver arriba" (48px, fijo abajo a la derecha) tapaba el final del pie */
+@media (max-width: 720px) { .site-footer { padding-bottom: calc(1.25rem + 64px); } }
