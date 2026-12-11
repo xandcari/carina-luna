@@ -1,7 +1,7 @@
 /* Estadísticas de visitas con GoatCounter (sin cookies, sin guardar IP)
    - Solo funciona en la dirección oficial: no cuenta pruebas locales ni copias del sitio.
    - Si el navegador pide no ser rastreado (Do Not Track o Global Privacy Control), no se comunica con GoatCounter.
-   - Cuenta la sección que se ve (#community, #skills, …) y muestra el total de visitas en el pie.
+   - Cuenta la sección que se ve (#community, #skills, …). Las estadísticas se ven solo en el panel de GoatCounter (cariluna.goatcounter.com); el sitio no muestra contador.
    - El script de GoatCounter (goatcounter.js) se sirve desde este mismo sitio.
    Para cambiar de cuenta: modificar CODIGO acá y la dirección en la política de seguridad (CSP) de index.html. */
 (function () {
@@ -36,21 +36,4 @@
   };
   document.head.appendChild(s);
 
-  // 2) contador de visitas en el pie
-  var total = null;
-  function pintar() {
-    var caja = document.getElementById("visitas"), n = document.getElementById("visitasN");
-    if (!caja || !n || total === null) return;
-    n.textContent = total.toLocaleString(document.documentElement.lang || "es");
-    caja.hidden = false;
-  }
-  fetch(BASE + "/counter/TOTAL.json", { credentials: "omit" })
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (d) {
-      var v = d && parseInt(String(d.count).replace(/\D/g, ""), 10);
-      if (v >= 0) { total = v; pintar(); }
-    })
-    .catch(function () { /* si GoatCounter no responde, el contador simplemente no se muestra */ });
-  // al cambiar de idioma, se reformatea el número (1.234 / 1,234)
-  try { new MutationObserver(pintar).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] }); } catch (e) {}
 })();

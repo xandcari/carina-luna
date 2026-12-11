@@ -233,7 +233,6 @@ window.T = {
     },
     footer: "Hecho con cuidado en Buenos Aires.",
     rights: "Fotos, videos y textos: todos los derechos reservados",
-    visits: "visitas",
     top: "Volver arriba"
   },
 
@@ -383,7 +382,6 @@ window.T = {
     },
     footer: "Made with care in Buenos Aires.",
     rights: "Photos, videos and texts: all rights reserved",
-    visits: "visits",
     top: "Back to top"
   },
 
@@ -533,7 +531,6 @@ window.T = {
     },
     footer: "Fait avec soin à Buenos Aires.",
     rights: "Photos, vidéos et textes : tous droits réservés",
-    visits: "visites",
     top: "Retour en haut"
   },
 
@@ -683,7 +680,6 @@ window.T = {
     },
     footer: "Mit Sorgfalt in Buenos Aires gemacht.",
     rights: "Fotos, Videos und Texte: alle Rechte vorbehalten",
-    visits: "Besuche",
     top: "Nach oben"
   }
 };
